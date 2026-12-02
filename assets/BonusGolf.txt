@@ -1,0 +1,34 @@
+# Duel bonus minigame (golf) text - built by tools/bonus_text.py
+#
+# Each text line is one line in the message box (26 characters at most,
+# 25 for the last line before <PAGE> because the down arrow sits at the end).
+#   <PAGE>    wait for A, then start a new page
+#   <CHOICE>  show the Yes / No cursor (the line above holds Yes and No at
+#             fixed columns: keep "  Yes  No" lined up the same way)
+#   <END>     end of the message
+#   @msg1..3  where each message starts. msg1 = "read the rules?",
+#             msg2 = the rules (Yes), msg3 = the closing lines (No skips here).
+#             msg2 runs straight on into msg3.
+#
+# The glyphs: line is kept up to date by the tool: it lists which character
+# each letter tile is, starting at tile 104 of assets/BonusGolf.bmp.
+glyphs: "Readthmingruls?YNoTw+PA.M'c!vpbW,kG"
+
+@msg1
+Read the minigame rules?
+  Yes  No
+<CHOICE>
+@msg2
+The winner aims with +Pad
+and times A on the gauge.
+<PAGE>
+Mind the wind's direction
+and its strength!
+<PAGE>
+The losers move with +Pad
+and press A to blow wind.
+<PAGE>
+@msg3
+Well then, good luck!
+Go win a good item!
+<END>

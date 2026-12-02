@@ -222,7 +222,7 @@ Inside of the rock<END>
 //POINTER #40 @ $30286C - STRING #40 @ $30260E
 
 #WRITE(GBA,$30286C)
-Chronos Lab<END>
+Chrono's Lab<END>
 
 //POINTER #41 @ $302870 - STRING #41 @ $302614
 
@@ -457,7 +457,7 @@ TV Station<END>
 //POINTER #87 @ $302928 - STRING #87 @ $30276B
 
 #WRITE(GBA,$302928)
-Chronos Lab<END>
+Chrono's Lab<END>
 
 //POINTER #88 @ $30292C - STRING #88 @ $302771
 
@@ -497,7 +497,7 @@ Experiment Base<END>
 //POINTER #95 @ $302948 - STRING #95 @ $3027A7
 
 #WRITE(GBA,$302948)
-Chronos Lab<END>
+Chrono's Lab<END>
 
 //POINTER #96 @ $30294C - STRING #96 @ $3027AD
 

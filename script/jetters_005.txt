@@ -1726,8 +1726,8 @@ However, I can't just let you by.<WAIT>
 If you can answer this question,<LINE>
 I'll open the gate for you.<WAIT>
 
-//カンバンコーラスたいは　うたのなかで<LINE>
-//ぜんいんで　あわせて<WAIT>
+In their song, the Signpost Chorus<LINE>
+all together, altogether...<WAIT>
 
 The Chorus has how many members?<LINE>
     12    13    14<PROMPT_3><$00><$02><$06><$02><$0C><$02><$05><$93><$05><$93><$05><$94>

@@ -412,7 +412,7 @@ Beware of regenerating mushrooms!<END>
 #WRITE(GBA,$1C1BC4)
 <JUMP_FULL_HEALTH><$04><$23>
 My husband really is ungrateful of<LINE>
-what I do for him...<END>
+what I do for him...<WAIT>
 Ah, are you hurt?<LINE>
 Just a second...<WAIT>
 <HEAL><SFX><$30>There you go!<LINE>
@@ -2022,7 +2022,7 @@ Caldera Drop!<SFX><$0C><END>
 
 #WRITE(GBA,$1C1E4C)
 Bomberman obtains the<LINE>
-Fuse!<SFX><$0C><END>
+Balloon!<SFX><$0C><END>
 
 
 //POINTER #197 @ $1C1E50 - STRING #197 @ $1C176C

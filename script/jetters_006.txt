@@ -233,7 +233,7 @@ One for Doora, my biggest fan.<LINE>
 And one for Mr. Bomberman.<WAIT>
 
 Bomberman obtains<LINE>
-<SFX><$0C>Akane's Signature!<WAIT>
+<SFX><$0C>Akane's Autograph!<WAIT>
 
 Just so you know,<LINE>
 I use special paper and ink!<END>
@@ -512,7 +512,7 @@ L-O-V-E!<LINE>
 I love Aka-...<WAIT>
 
 Ah! T-that's...? T-That's...!<LINE>
-Akane-chan's signature!<WAIT>
+Akane-chan's Autograph!<WAIT>
 
 It's so nice... So pretty...<LINE>
 I'm so jealous...<END>

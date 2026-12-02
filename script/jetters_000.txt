@@ -19,30 +19,78 @@
 #JMP($54A000)
 // --------------------------------------
 
-// 1. Classic Rule
+// Rule explanations ("Learn" on the Duel rules screen), one entry per rule.
+// Box: 22 characters per line, 2 lines per page (<WAIT> = next page).
+
+// 1. Classic
 #WRITE(GBA,$1B5D10)
-Classic bomb battle.<LINE>
-Defeat all the rivals!<WAIT>
+The classic battle!<LINE>
+Bomb your rivals!<WAIT>
 
-// 2. Survival Rule
+Fight it out! The last<LINE>
+one standing wins!<WAIT>
+
+Get an egg to ride a<LINE>
+Louie for the edge!<WAIT>
+
+Choose from 5 stages.<LINE>
+Set handicaps & items!<END>
+
+// 2. Balloons
 #WRITE(GBA,$1B5D14)
-Team survival mode.<LINE>
-Last one wins!<WAIT>
+Catch the balloons and<LINE>
+take them to the gate!<WAIT>
 
-// 3. Louie Rule
+Most points when time<LINE>
+runs out wins!<WAIT>
+
+Deliver many at once<LINE>
+for more points, but<WAIT>
+
+you'll get heavy and<LINE>
+walk slower. Careful!<WAIT>
+
+If hit, you lose them,<LINE>
+but revive right away!<END>
+
+// 3. Key & Flee
 #WRITE(GBA,$1B5D18)
-Ride Louie for battle.<LINE>
-Gain a big advantage!<WAIT>
+Search puddles for the<LINE>
+key. First out wins!<WAIT>
 
-// 4. Stage & Items Rule
+You can cross puddles,<LINE>
+but watch for bombs!<WAIT>
+
+In a pinch, use blasts<LINE>
+to move key and door!<WAIT>
+
+Get hit and you drop<LINE>
+items but revive fast!<END>
+
+// 4. Dodge Bomb
 #WRITE(GBA,$1B5D1C)
-Five stages to select.<LINE>
-Set items and Hcaps!<END>
+Dodge the bomb rain!<LINE>
+Last one left wins!<WAIT>
 
-// 5. Debug Menu Hidden Rule
+You can't place bombs,<LINE>
+but punch and kick!<WAIT>
+
+Watch the blast marks<LINE>
+and run to safe spots!<END>
+
+// 5. Turf Paint
 #WRITE(GBA,$1B5D20)
-Custom Debug Mode.<LINE>
-Adjust the settings!<END>
+Your blasts paint the<LINE>
+floor in your color!<WAIT>
+
+Most paint when time<LINE>
+runs out wins!<WAIT>
+
+Get hit and your area<LINE>
+gets cut in half!<WAIT>
+
+Take out the grunts<LINE>
+to grab items!<END>
 
 //POINTER #0 @ $1BD804 - STRING #0 @ $1BD770
 

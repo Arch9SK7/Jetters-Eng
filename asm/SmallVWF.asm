@@ -190,7 +190,10 @@ putChar:
 	mov r5, r1	; r5 = current overflow
 	add r1, r1, r2	; r1 will be new overflow, r2 is spare after this
 	cmp r1, #8
-	ble NoNewTile	; if overflow >8 move to next tile
+	bgt PutChar_NewTile
+	mov r3, #0
+	b NoNewTile
+PutChar_NewTile:
     mov r2, #8
 	sub r1, r1, r2
 	; clear next tile
@@ -258,6 +261,8 @@ PrintHalfChar_loop:
 	orr r1,r2
 	str r1, [r4,r7]
 
+	cmp r3, #0	; r3 = 0: character fits, no overflow tile to write
+	beq PrintHalfChar_next
 	ldr r1, [r0,r7] ; now do overflow tile
 	ldr r2, [r3,r7]
 	lsr r1,r6	; swap shifts (i think this will work)
@@ -266,6 +271,7 @@ PrintHalfChar_loop:
 	orr r1,r2
 	str r1, [r3,r7]
 
+PrintHalfChar_next:
 	add r7,r7,4	; each row = 4 bytes
 	cmp r7, #0x20	; are 8 rows printed?
 	bne PrintHalfChar_loop

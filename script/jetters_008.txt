@@ -137,7 +137,7 @@ Press the A Button to use.<NEXT>
 //POINTER #22 @ $1CC870 - STRING #22 @ $1CA5FA
 
 #WRITE(GBA,$1CC870)
-<NAME_CARD><$16>Planet Nonbiri - Dig Site Dungeon<LINE>
+<NAME_CARD><$16>Planet Nonbiri - Excavation Site<LINE>
 <NEXT>
 
 //POINTER #23 @ $1CC874 - STRING #23 @ $1CA618

@@ -121,6 +121,11 @@ tools\lzss -evo build\MotoMini_Tiles.bin
 tools\g4custom build\EndCred_Tiles.bin assets\EndCred.bmp
 tools\lzss -evo build\EndCred_Tiles.bin
 
+:: Duel bonus minigame text (assets\BonusGolf.txt + assets\BonusGolf.bmp)
+python tools\bonus_text.py || goto :error
+tools\lzss -evo build\BonusGolfA_Tiles.bin
+tools\lzss -evo build\BonusGolfB_Tiles.bin
+
 :: Sprite frame layouts (sprites\frames\*.txt -> build\sprite_frames.asm)
 python tools\spriteframes.py build || goto :error
 
