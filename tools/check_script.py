@@ -72,6 +72,108 @@ def scan(path, tbl, widths):
     return jmp, size, unknown, lines
 
 
+# --- text box tile budget ----------------------------------------------------
+# The story text box has 46 8x8 tiles for one page (both lines plus the down
+# arrow). The VWF starts each line on a new tile; if a page needs more than 46
+# tiles the tile counter wraps round and the first letters of the page get
+# overwritten (the start of the text disappears). Checked for the dialogue
+# blocks only; name cards, menus etc. use other boxes.
+PAGE_TILES = 46
+PAGE_FILES = ('jetters_001.txt', 'jetters_004.txt', 'jetters_005.txt', 'jetters_006.txt',
+              'jetters_007.txt', 'jetters_010.txt')
+PAGE_ENDS = {'<WAIT>', '<END>', '<NEXT>', '<CLOSE>', '<E01F_CLEAR>', '<PAUSE>', '<JUMP>',
+             '<PROMPT_YES>', '<PROMPT_NO>', '<PROMPT_3>', '<PROMPT_SWAP_YES>', '<PROMPT_SWAP_NO>'}
+LINE_BREAKS = {'<LINE>', '<HALF>'}
+VAR_WIDTH = {'<NAME>': 60, '<NUMBER0>': 24, '<NUMBER1>': 24, '<NUMBER2>': 24,
+             '<PLACE>': 80, '<WORLD>': 60, '<PLANET>': 60}
+
+
+def load_all_widths(path):
+    """All 256 entries of WidthTable in Font.asm, by byte value."""
+    vals = []
+    try:
+        txt = open(path, encoding='utf-8', errors='replace').read()
+    except OSError:
+        return None
+    if 'WidthTable:' not in txt:
+        return None
+    for line in txt[txt.index('WidthTable:'):].splitlines():
+        line = line.split(';')[0].strip()
+        m = re.match(r'\.fill\s+(\d+)\s*,\s*(\d+)', line)
+        if m:
+            vals += [int(m.group(2))] * int(m.group(1))
+        m = re.match(r'\.db\s+(.*)', line)
+        if m:
+            vals += [int(x) for x in m.group(1).split(',') if x.strip()]
+        if len(vals) >= 256:
+            break
+    return vals[:256] if len(vals) >= 256 else None
+
+
+def load_codes(path):
+    codes = {}
+    for raw in open(path, encoding='utf-8', errors='replace'):
+        line = raw.rstrip('\r\n').lstrip('/')
+        if '=' in line:
+            k, v = line.split('=', 1)
+            if len(k) == 2:
+                codes[v] = int(k, 16)
+    return codes
+
+
+def page_tiles(tokens, widths, codes):
+    tile, ov = 0, 0
+    for t in tokens:
+        if t in LINE_BREAKS:
+            tile, ov = tile + 1, 0
+            continue
+        if len(t) == 1:
+            w = widths[codes[t]] if t in codes else 8
+        else:
+            w = VAR_WIDTH.get(t, 0)
+        if not w:
+            continue
+        if ov + w > 8:
+            tile, ov = tile + 1, ov + w - 8
+        else:
+            ov += w
+    return tile + 1
+
+
+def check_pages(files):
+    widths = load_all_widths(os.path.join(ROOT, 'asm', 'Font.asm'))
+    if widths is None:
+        return []
+    codes = load_codes(os.path.join(ROOT, 'script', 'jetters_eng.tbl'))
+    over = []
+    for f in files:
+        if os.path.basename(f) not in PAGE_FILES:
+            continue
+        page, start, skip = [], None, 0
+        for ln, raw in enumerate(open(f, encoding='utf-8', errors='replace'), 1):
+            line = raw.rstrip('\r\n')
+            if line.startswith('//') or line.lstrip().startswith('#') or not line.strip():
+                continue
+            for t in TOKEN.findall(line):
+                if start is None:
+                    start = ln
+                if t in PAGE_ENDS:
+                    n = page_tiles(page + ['\u25bc'], widths, codes)  # down arrow at the end
+                    if n > PAGE_TILES:
+                        over.append((os.path.basename(f), start, n))
+                    page, start = [], None
+                elif t.startswith('<$'):
+                    if skip == 'next':
+                        skip = int(t[2:4], 16)
+                elif t == '<NAME_CARD_RAW>':
+                    skip = 'next'   # speaker name: <$len> then that many characters
+                elif isinstance(skip, int) and skip > 0:
+                    skip -= 1
+                else:
+                    page.append(t)
+    return over
+
+
 def main_args(args):
     rom = None
     width = None
@@ -126,6 +228,12 @@ def main_args(args):
         print('\nWidest lines (use --width N to list all over N px):')
         for w, n, ln, p in reversed(allines[-5:]):
             print('  %3d px  %s:%d  %s' % (w, n, ln, p.strip()))
+    over = check_pages(files)
+    if over:
+        print('\nWARNING: %d text box page(s) need more than %d tiles - the start of the page will get'
+              ' overwritten. Shorten or re-wrap these pages:' % (len(over), PAGE_TILES))
+        for name, ln, n in over:
+            print('  %s:%d  %d tiles' % (name, ln, n))
     if not ok:
         print('\nScript check FAILED - fix the #JMP addresses above so no block overlaps the next.')
         return 1

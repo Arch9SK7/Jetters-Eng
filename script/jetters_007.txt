@@ -61,10 +61,10 @@ sing posts or something like that.<END>
 //POINTER #4 @ $1CA208 - STRING #4 @ $1C791A
 
 #WRITE(GBA,$1CA208)
-If you go past the cliff and head north<LINE>
-you'll find where old man Ibushi lives.<WAIT>
+Head north past the cliff and you'll<LINE>
+find where old man Ibushi lives.<WAIT>
 
-He's rather strange, and has a hobby of<LINE>
+He's rather strange. His hobby is<LINE>
 building these things called sign posts.<WAIT>
 
 He writes words on wooden boards<LINE>
@@ -241,7 +241,7 @@ not it either... Well anyway, you'll see.<END>
 //POINTER #19 @ $1CA244 - STRING #19 @ $1C7DBF
 
 #WRITE(GBA,$1CA244)
-<JUMP_FULL_HEALTH><$07><$6C>Oh! You aren't hurt, are you?<<LINE>
+<JUMP_FULL_HEALTH><$07><$6C>Oh! You aren't hurt, are you?<LINE>
 Sit still for a second...<WAIT>
 
 <HEAL><SFX><$30>Alright, with this you should be fine.<LINE>
@@ -1021,7 +1021,7 @@ Now that I've got what I wanted, I'll<LINE>
 be returning to the present day.<WAIT>
 
 Then isn't the end, Mighty. I'll be<LINE>
-waiting for you on my battleship!<<WAIT>
+waiting for you on my battleship!<WAIT>
 
 Mwahahahahaha......<END>
 
@@ -1071,7 +1071,7 @@ to the battleship now!<WAIT>
 Reports show that the interior of the<LINE>
 Armor Joe is split into four areas.<WAIT>
 
-It looks like Mujoe is waiting at the<<LINE>
+It looks like Mujoe is waiting at the<LINE>
 deepest point of the fourth area.<PAUSE>
 
 

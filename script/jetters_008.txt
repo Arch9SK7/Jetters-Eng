@@ -149,7 +149,7 @@ Press the A Button to use.<NEXT>
 //POINTER #24 @ $1CC878 - STRING #24 @ $1CA635
 
 #WRITE(GBA,$1CC878)
-<NAME_CARD><$18>Planet Sekaseka - Chronos Lab<LINE>
+<NAME_CARD><$18>Planet Sekaseka - Chrono's Lab<LINE>
 <NEXT>
 
 //POINTER #25 @ $1CC87C - STRING #25 @ $1CA651

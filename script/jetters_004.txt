@@ -1191,7 +1191,7 @@ stop to their plans!<END>
 #WRITE(GBA,$1C1CCC)
 <JUMP_FLAG_SET><$02><$0D><$04><$65>
 ~Science News~<LINE>
-Dr. Chronos of the planet Sekaseka<WAIT>
+Dr. Chrono of the planet Sekaseka<WAIT>
 has begun development of an invention<LINE>
 known as the Time Engine!<END>
 
@@ -1200,7 +1200,7 @@ known as the Time Engine!<END>
 
 #WRITE(GBA,$1C1CD0)
 ~Science News~<LINE>
-Dr. Chronos of the planet Sekaseka<WAIT>
+Dr. Chrono of the planet Sekaseka<WAIT>
 has at last completed the development<LINE>
 of his invention, the Time Engine!<END>
 

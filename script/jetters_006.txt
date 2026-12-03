@@ -159,53 +159,53 @@ How inconvenient! He's not here!<LINE>
 //POINTER #9 @ $1C7688 - STRING #9 @ $1C577D
 
 #WRITE(GBA,$1C7688)
-//Thank you so much! I didn't think<LINE>
-//we'd ever get out...<WAIT>
+Thank you so much! I didn't think<LINE>
+we'd ever get out...<WAIT>
 
-//While I wish I could say that everyone<LINE>
-//has now been saved, there<WAIT>
+While I wish I could say that everyone<LINE>
+has now been saved, there<WAIT>
 
-//is actually still one person missing.<LINE>
-//The idol Akane...<WAIT>
+is actually still one person missing.<LINE>
+The idol Akane...<WAIT>
 
-//She is being held captive inside the<LINE>
-//Television Station.<WAIT>
+She is being held captive inside the<LINE>
+Television Station.<WAIT>
 
-//That's the biggest building in the<LINE>
-//East side of the city.<WAIT>
+That's the biggest building in the<LINE>
+East side of the city.<WAIT>
 
-//I will open up the underground path<LINE>
-//leading to Caldera Lake for you.<WAIT>
+I will open up the underground path<LINE>
+leading to Caldera Lake for you.<WAIT>
 
-//You will need the power of the Aqua<LINE>
-//Bomb to put out the fires in this city.<WAIT>
+You will need the power of the Aqua<LINE>
+Bomb to put out the fires in this city.<WAIT>
 
-//Please, hurry to the East side of<LINE>
-//Lava City!<END>
+Please, hurry to the East side of<LINE>
+Lava City!<END>
 
-I'm the one who has to open the door?<LINE>
-Let's see here, on page three...<WAIT>
+//I'm the one who has to open the door?<LINE>
+//Let's see here, on page three...<WAIT>
 
-"Thank you so much! I didn't think<LINE>
-we'd ever get out..."<WAIT>
+//"Thank you so much! I didn't think<LINE>
+//we'd ever get out..."<WAIT>
 
-"Hero, you were a bit too late and<LINE>
-those Bandits took Akane away..."<WAIT>
+//"Hero, you were a bit too late and<LINE>
+//those Bandits took Akane away..."<WAIT>
 
-How do you say this word? "Boo cake?"<LINE>
-Oh wait, wrong script...<WAIT>
+//How do you say this word? "Boo cake?"<LINE>
+//Oh wait, wrong script...<WAIT>
 
-She's being held inside the TV Station.<LINE>
-It's the largest building in the East.<WAIT>
+//She's being held inside the TV Station.<LINE>
+//It's the largest building in the East.<WAIT>
 
-Anyways, get the Caldera Drop...<LINE>
-Make the Aqua Bomb, and save Akane.<WAIT>
+//Anyways, get the Caldera Drop...<LINE>
+//Make the Aqua Bomb, and save Akane.<WAIT>
 
-I don't get paid enough for this...<LINE>
-Gotta head to the next gig...<WAIT>
+//I don't get paid enough for this...<LINE>
+//Gotta head to the next gig...<WAIT>
 
-"Pt.2 Akane Gets Showered"?<LINE>
-Oh right. *click*<END>
+//"Pt.2 Akane Gets Showered"?<LINE>
+//Oh right. *click*<END>
 
 
 //POINTER #10 @ $1C768C - STRING #10 @ $1C5866
@@ -266,7 +266,7 @@ what the Bandits have done!<WAIT>
 
 //Bandits have done with him.<LINE>
 //We have to do something!<WAIT>
-Bomberman. Come with with me to<LINE>
+Bomberman. Come with me to<LINE>
 Dr. Chrono's Lab.<WAIT>
 
 There's no way we can let those<LINE>
@@ -557,13 +557,13 @@ going on there right now...<END>
 //POINTER #31 @ $1C76E0 - STRING #31 @ $1C603D
 
 #WRITE(GBA,$1C76E0)
-//Ah! You're the leader of the Jetters!<LINE>
-//Welcome to Ember City!<WAIT>
+Ah! You're the leader of the Jetters!<LINE>
+Welcome to Ember City!<WAIT>
 
-//East of here is the much larger<LINE>
-//Lava City.<END>
-I'm a big fan! **Blush**<LINE>
-(He's even hotter IRL!)<END>
+East of here is the much larger<LINE>
+Lava City.<END>
+//I'm a big fan! **Blush**<LINE>
+//(He's even hotter IRL!)<END>
 
 
 //POINTER #32 @ $1C76E4 - STRING #32 @ $1C607E
@@ -702,13 +702,13 @@ Caldera Lake.<WAIT>
 Researchers said they've found a<LINE>
 new phase of water there...<WAIT>
 
-//A bomb made from that water may be<LINE>
-//able to extinguish flames!<END>
+A bomb made from that water may be<LINE>
+able to extinguish flames!<END>
 
 //Apparently a more compact fire<LINE>
 //extinguisher could be made from it...<END>
-Are you going to get the new<LINE>
-"iXtinguisher 15 Pro" next year?<END>
+//Are you going to get the new<LINE>
+//"iXtinguisher 15 Pro" next year?<END>
 
 
 //POINTER #42 @ $1C770C - STRING #42 @ $1C6353
@@ -809,16 +809,16 @@ was captured by those Bandits...<END>
 
 #WRITE(GBA,$1C7730)
 <JUMP_FULL_HEALTH><$06><$64>
-//Mister, it appears you've been burned.<LINE>
-//Hold still just a moment...<WAIT>
-You're on fire! Literally!<LINE>
-Let me put you out!<WAIT>
+Mister, it appears you've been burned.<LINE>
+Hold still just a moment...<WAIT>
+//You're on fire! Literally!<LINE>
+//Let me put you out!<WAIT>
 
 <HEAL><SFX><$30>
-//Alright, you're good to go!<LINE>
-//Don't overdo it now.<END>
-I was a healer once...<LINE>
-Until I took an arrow to the knee...<END>
+Alright, you're good to go!<LINE>
+Don't overdo it now.<END>
+//I was a healer once...<LINE>
+//Until I took an arrow to the knee...<END>
 
 //POINTER #52 @ $1C7734 - STRING #52 @ $1C6611
 
@@ -894,26 +894,26 @@ rid of the Hige Hige Bandits.<END>
 //POINTER #57 @ $1C7748 - STRING #57 @ $1C6798
 
 #WRITE(GBA,$1C7748)
-//Why are you here at a time like this?<LINE>
-//You must have a lot of free time...<WAIT>
-Why'd you blow up the entrance!?<LINE>
-I spent countless hours piling u-!<WAIT>
+Why are you here at a time like this?<LINE>
+You must have a lot of free time...<WAIT>
+//Why'd you blow up the entrance!?<LINE>
+//I spent countless hours piling u-!<WAIT>
 
-//...Ah! You're one of the Jetters, aren't<LINE>
-//you? Doctor Chrono's laboratory is<WAIT>
-Ah! You're one of the Jetters aintcha?<LINE>
-The Doc's Lab's Northwest.<WAIT>
+...Ah! You're one of the Jetters, aren't<LINE>
+you? Doctor Chrono's laboratory is<WAIT>
+//Ah! You're one of the Jetters aintcha?<LINE>
+//The Doc's Lab's Northwest.<WAIT>
 
-//located in the NorthWest portion of<LINE>
-//this Volcano Area.<WAIT>
+located in the NorthWest portion of<LINE>
+this Volcano Area.<WAIT>
 
-//There are many monsters here that<LINE>
-//can't be hurt by fire, so watch out!<WAIT>
-Not sure why people upgrade their<LINE>
-iXtinguishers... It's all the same...<WAIT>
+There are many monsters here that<LINE>
+can't be hurt by fire, so watch out!<WAIT>
+//Not sure why people upgrade their<LINE>
+//iXtinguishers... It's all the same...<WAIT>
 
-Supposedly the latest model can kill<LINE>
-those lizards 0.1 seconds faster...<END>
+//Supposedly the latest model can kill<LINE>
+//those lizards 0.1 seconds faster...<END>
 
 
 //POINTER #58 @ $1C774C - STRING #58 @ $1C6830
@@ -992,7 +992,7 @@ you own CoroCoro Comics for.<END>
 
 //can find a Karabon that can change how<LINE>
 //quickly your bombs detonate.<END>
-Dr. Chorono's Lab is in the<LINE>
+Dr. Chrono's Lab is in the<LINE>
 North Volcano Area.<WAIT>
 
 The Karabon there can change how fast<LINE>
@@ -1232,13 +1232,13 @@ there are still some monsters around.<END>
 
 #WRITE(GBA,$1C77B4)
 <JUMP_FLAG_SET><$01><$2F><$06><$55>
-Lava Television - Main Office<END>
+Lava TV Headquarters<END>
 
 
 //POINTER #85 @ $1C77B8 - STRING #85 @ $1C6E38
 
 #WRITE(GBA,$1C77B8)
-Lava Television - Main Office<WAIT>
+Lava TV Headquarters<WAIT>
 
 We'll be live at 6 o'clock on Wednesday<LINE>
 with an official announcement!<END>
@@ -1302,11 +1302,11 @@ Higeeeeeeeeeeeeeeeeee!<END>
 //POINTER #88 @ $1C77C4 - STRING #88 @ $1C6F8E
 
 #WRITE(GBA,$1C77C4)
-//Hey, Petitra!<LINE>
+//Hey, Pteradon!<LINE>
 //Are you alright?<LINE>
-Hey, Petitra! You alright bruh?<WAIT>
+Hey, Pteradon! You alright bruh?<WAIT>
 
-Ah, Doora! Thanks, you saved me!~<LINE>
+Ah, Dora! Thanks, you saved me!~<LINE>
 I really didn't know what to do...<WAIT>
 
 I'm sorry it took so long to get here.<LINE>
@@ -1340,9 +1340,9 @@ I'll help you out too!<END>
 
 #WRITE(GBA,$1C77C8)
 //Became friends with the Karabon<LINE>
-//<SFX_LOAD><$00><SFX><$5C>Petitra!<WAIT>
+//<SFX_LOAD><$00><SFX><$5C>Pteradon!<WAIT>
 Bomberman became friends with<LINE>
-Karabon <SFX_LOAD><$00><SFX><$5C>Petitra!<WAIT>
+Karabon <SFX_LOAD><$00><SFX><$5C>Pteradon!<WAIT>
 
 //My ability is the Lazy Bomb. With it,<LINE>
 //bombs with take longer to detonate.<WAIT>

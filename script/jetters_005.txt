@@ -757,7 +757,7 @@ The Signpost Kingdom!<WAIT>
 And I am the king of this kingdom.<LINE>
 Signpost Woodrow the IIIrd.<WAIT>
 
-Welcome, Bomberman. Since that day<<LINE>
+Welcome, Bomberman. Since that day<LINE>
 long ago when you began helping<WAIT>
 
 Ibushi on the planet Nonbiri, it became<LINE>

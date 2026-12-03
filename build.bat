@@ -1,6 +1,17 @@
 @echo on
 if not exist build mkdir build
 
+:: --- Optional: armor mitigation fix (changes gameplay, not in the original game) ---
+:: Asks once. To skip the question run "build.bat Y" or "build.bat N".
+set "ARMOR_FIX="
+if /I "%~1"=="Y" set ARMOR_FIX=1
+if /I "%~1"=="N" set ARMOR_FIX=0
+if not defined ARMOR_FIX (
+  choice /C YN /M "Do you wish to apply the armor mitigation fix?"
+  if errorlevel 2 (set ARMOR_FIX=0) else (set ARMOR_FIX=1)
+)
+if "%ARMOR_FIX%"=="1" (echo Armor mitigation fix: ON) else (echo Armor mitigation fix: OFF - original armor behaviour)
+
 :: --- 1. Standard Game Assets ---
 tools\g1.exe assets\BattleMenu.bmp build\BattleMenuTile.bin build\BattleMenuMap.bin
 tools\lzss.exe -evo build\BattleMenuTile.bin
@@ -130,7 +141,7 @@ tools\lzss -evo build\BonusGolfB_Tiles.bin
 python tools\spriteframes.py build || goto :error
 
 :: --- 4. Final Injection ---
-tools\armips.exe build.asm -stat || goto :error
+tools\armips.exe build.asm -stat -definelabel ARMOR_FIX %ARMOR_FIX% || goto :error
 :: Make sure no script file overlaps the next one (and the text areas are still empty)
 python tools\check_script.py --rom jetters_eng.gba || goto :error
 tools\Atlas jetters_eng.gba script\jetters_000.txt
