@@ -244,7 +244,7 @@ Dull Axe<END>
 ////POINTER #44 @ $1D2F58 - STRING #44 @ $1D2CED
 
 #WRITE(GBA,$1D2F58)
-Door Key<END>
+Gate Key<END>
 
 ////POINTER #45 @ $1D2F5C - STRING #45 @ $1D2CF3
 

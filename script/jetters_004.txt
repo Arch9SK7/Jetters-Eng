@@ -59,7 +59,7 @@ and then traverse the cliffs.<END>
 #WRITE(GBA,$1C1B48)
 Do you know of Dr. Midori's ancient<LINE>
 civilization research?<WAIT>
-Apparently a large Beam Cannon was<LINE>
+Apparently, a large Beam Cannon was<LINE>
 recently discovered at the dig site.<WAIT>
 According to legend, that Beam Cannon<LINE>
 possesses great destructive power.<WAIT>
@@ -74,8 +74,8 @@ suddenly fire though...<END>
 #WRITE(GBA,$1C1B4C)
 Oh! You're from the Jetters!<WAIT>
 I saw it, you know! The same day that<LINE>
-the huge quake occurred a<WAIT>
-strange spaceship descended in the<LINE>
+the huge quake occurred,<WAIT>
+a strange spaceship descended in the<LINE>
 direction of Foress Town to the east.<WAIT>
 None of the adults believed me.<LINE>
 But you'll believe me, right?<END>
@@ -115,7 +115,7 @@ If you could, please take this to him.<LINE>
 He's going to need it.<WAIT>
 
 <SET_FLAG><$02><$00>
-Bomberman obtains the<LINE>
+Bomberman obtained the<LINE>
 <NAME><$2A>!
 <SFX><$0C><SET_FLAG><$01><$20><WAIT>
 
@@ -191,9 +191,9 @@ the river, you can knock them over!<END>
 //POINTER #15 @ $1C1B78 - STRING #15 @ $1BE41A
 
 #WRITE(GBA,$1C1B78)
-In the past a group of two treasure<LINE>
+In the past, a group of two treasure<LINE>
 hunters were renting this room.<WAIT>
-But lately I haven't seen them at all.<LINE>
+But lately, I haven't seen them at all.<LINE>
 I wonder where they went off to...<WAIT>
 I really miss the rent money they<LINE>
 used to bring in.<END>
@@ -215,7 +215,7 @@ Don't over do it now.<END>
 
 #WRITE(GBA,$1C1B80)
 <JUMP_FLAG_SET><$02><$0D><$04><$42>
-Not long ago a spaceship landed in<LINE>
+Not long ago, a spaceship landed in<LINE>
 the forest to the south.<WAIT>
 After that, some strange guys started<LINE>
 hanging around outside the city.<WAIT>
@@ -260,11 +260,11 @@ Women's Meeting<END>
 //POINTER #22 @ $1C1B94 - STRING #22 @ $1BE5F3
 
 #WRITE(GBA,$1C1B94)
-Recently two treasure hunters moved<LINE>
+Recently, two treasure hunters moved<LINE>
 into the house that is next to<WAIT>
 the laboratory in this town.<WAIT>
 
-Someday I want to try hunting for<LINE>
+Someday, I want to try hunting for<LINE>
 treasure as well!<END>
 
 
@@ -287,7 +287,7 @@ get my <NAME><$2A> would take forever.
 <WAIT>
 Oh! Is that my axe? Thank you for<LINE>
 bringing it to me.<WAIT>
-With this I can finally gather wood<LINE>
+With this, I can finally gather wood<LINE>
 and fix the bridge.<WAIT>
 I don't need this <NAME><$2B><LINE>
 anymore, so you can have it.<WAIT>
@@ -428,7 +428,7 @@ what I do for him...<END>
 //POINTER #36 @ $1C1BCC - STRING #36 @ $1BEBD1
 
 #WRITE(GBA,$1C1BCC)
-Somewhere on this planet there is a<LINE>
+Somewhere on this planet, there is a<LINE>
 Karabon with incredible power.<WAIT>
 But exactly where it is and what kind<LINE>
 of ability it possesses, I don't know...<WAIT>
@@ -469,10 +469,10 @@ Karabon travelling with you.<WAIT>
 In that case, take this.<WAIT>
 
 <SET_FLAG><$02><$09>
-Bomberman obtains the<LINE>
+Bomberman obtained the<LINE>
 Karabon Encyclopedia!<SFX><$0C><SET_FLAG><$01><$08><WAIT>
 
-As you discover more Karabons they<LINE>
+As you discover more Karabons, they<LINE>
 will be added to your encyclopedia.<WAIT>
 If you are able to completely fill it,<LINE>
 please bring it back and show me.<END>
@@ -494,7 +494,7 @@ not selected.<END>
 //POINTER #41 @ $1C1BE0 - STRING #41 @ $1BEE31
 
 #WRITE(GBA,$1C1BE0)
-Ah I see... If you ever want to hear<LINE>
+Ah, I see... If you ever want to hear<LINE>
 about Karabons, be sure to come back!<END>
 
 
@@ -511,7 +511,7 @@ Want to hear about Karabon evolution?<LINE>
 //POINTER #43 @ $1C1BE8 - STRING #43 @ $1BEE9D
 
 #WRITE(GBA,$1C1BE8)
-Occasionally you will come across<LINE>
+Occasionally, you will come across<LINE>
 fruits that Karabons like to eat.<WAIT>
 If picked up, the Growth Meter of the<LINE>
 currently set Karabon will increase!<WAIT>
@@ -526,7 +526,7 @@ will fill the meter different amounts.<END>
 //POINTER #44 @ $1C1BEC - STRING #44 @ $1BEF48
 
 #WRITE(GBA,$1C1BEC)
-Ah I see... If you ever want to hear<LINE>
+Ah, I see... If you ever want to hear<LINE>
 about Karabon evolution, just ask!<END>
 
 
@@ -626,7 +626,7 @@ I lost... But a promise is a promise.<LINE>
 I'll hand over the key...<WAIT>
 
 <SET_FLAG><$02><$0C>
-Bomberman obtains the<LINE>
+Bomberman obtained the<LINE>
 Gate Key!<SFX><$0C><SET_FLAG><$01><$22><WAIT>
 
 Hey, I have a request...<LINE>
@@ -670,7 +670,7 @@ get to the other side.<END>
 
 #WRITE(GBA,$1C1C1C)
 <JUMP_FLAG_SET><$01><$13><$04><$C6>
-In the forest to the west of here<LINE>
+In the forest to the west of here,<LINE>
 there is a cave with mysterious ice.<WAIT>
 It doesn't melt very easily, so it's<LINE>
 very useful for cooling things down!<WAIT>
@@ -682,7 +682,7 @@ in East Aqua as a synthesis ingredient.<END>
 
 #WRITE(GBA,$1C1C20)
 Do you know the quick technique?<LINE>
-If you press the Start Button you<WAIT>
+If you press the Start Button, you<WAIT>
 can press the R Button to change bombs<LINE>
 and the L button the change Karabons!<END>
 
@@ -696,7 +696,7 @@ and the L button the change Karabons!<END>
 You want to pass through the gate?<LINE>
 That might be difficult...<WAIT>
 I somehow lost the key, and without<LINE>
-it the gate can't be opened.<WAIT>
+it, the gate can't be opened.<WAIT>
 I must have dropped it somewhere.<LINE>
 Maybe you could help me look for it?<WAIT>
 It might have fallen into the river, so<LINE>
@@ -717,7 +717,7 @@ perhaps the current carried it south...<END>
 #WRITE(GBA,$1C1C2C)
 Ah! Is that the key for the gate?<LINE>
 Thank you so much for finding it!<WAIT>
-Now the gate can finally be opened<LINE>
+Now, the gate can finally be opened<LINE>
 again. You're a lifesaver.<WAIT>
 Well then, let's get it open!<END>
 
@@ -725,7 +725,7 @@ Well then, let's get it open!<END>
 //POINTER #61 @ $1C1C30 - STRING #61 @ $1BF69D
 
 #WRITE(GBA,$1C1C30)
-Past the cliffs to the north you will<LINE>
+Past the cliffs to the north, you will<LINE>
 find Foress Town.<WAIT>
 As thanks for finding the key, please<LINE>
 take this Bomb Material.<WAIT>
@@ -798,7 +798,7 @@ I guess I'm out of luck...<END>
 <JUMP_FLAG_SET><$02><$8E><$04><$48>
 <JUMP_FLAG_SET><$02><$8C><$04><$46>
 <JUMP_FLAG_SET><$01><$2C><$04><$45>
-For years I have had little money and<LINE>
+For years, I have had little money and<LINE>
 have been a fairly poor person...<WAIT>
 It seems like no matter what I try,<LINE>
 I remain as poor as ever.<WAIT>
@@ -839,7 +839,7 @@ very long... But not anymore!<WAIT>
 Thank you! As a reward, please take<LINE>
 this single coin.<WAIT>
 
-Bomberman obtains the<LINE>
+Bomberman obtained the<LINE>
 <SFX><$0C><SET_FLAG><$01><$2D>Old Coin!<END>
 
 
@@ -853,7 +853,7 @@ As expected, you're a hard worker, hm?<END>
 
 #WRITE(GBA,$1C1C60)
 <NAME_CARD_RAW><$04>Elif
-Waaaaaah I'm so lonely and scared.<LINE>
+Waaaaaah, I'm so lonely and scared.<LINE>
 Where are you Mother...<WAIT>
 I'm really hungry too... Huh? You came<LINE>
 here to rescue me?<WAIT>
@@ -890,7 +890,7 @@ Bomberman, thank you so much.<LINE>
 You really helped us out.<WAIT>
 
 <NAME_CARD_RAW><$06>Trejur
-Not long ago I tried to use the cave<LINE>
+Not long ago, I tried to use the cave<LINE>
 that connects to the ruins.<WAIT>
 But it's been blocked by a boulder!<LINE>
 Those bandits must have done it...<WAIT>
@@ -908,7 +908,7 @@ Elif! Please join up with Bomberman<LINE>
 and help him out.<WAIT>
 
 <ANIMATE><$05><NAME_CARD_RAW><$04>Elif
-What!? But were we just reunited with<LINE>
+What!? But we were just reunited with<LINE>
 each other...<WAIT>
 No, I can't! I don't want to be away<LINE>
 from you again!<WAIT>
@@ -961,7 +961,7 @@ Take care out there, Elif...<END>
 
 #WRITE(GBA,$1C1C7C)
 <NAME_CARD_RAW><$06>Trejur
-Not long ago I tried to use the cave<LINE>
+Not long ago, I tried to use the cave<LINE>
 that connects to the ruins.<WAIT>
 But it's been blocked by a boulder!<LINE>
 Those bandits must have done it...<WAIT>
@@ -991,7 +991,7 @@ had to pay rent for our room in town.<END>
 
 #WRITE(GBA,$1C1C88)
 <NAME_CARD_RAW><$06>Huntar
-Not long ago I tried to use the cave<LINE>
+Not long ago, I tried to use the cave<LINE>
 that connects to the ruins.<WAIT>
 But it's been blocked by a boulder!<LINE>
 Those bandits must have done it...<WAIT>
@@ -1103,7 +1103,7 @@ Everyone else seems to have been<LINE>
 driven out from the excavation site.<WAIT>
 Hopefully once the cannon is excavated,<LINE>
 they'll safely return those two...<WAIT>
-But with the Hige Hige Bandits you<LINE>
+But with the Hige Hige Bandits, you<LINE>
 just never know what might happen.<WAIT>
 Ah... I'm worried...<LINE>
 I hope Doctor Midori is safe...<END>
@@ -1211,7 +1211,7 @@ of his invention, the Time Engine!<END>
 //So, you've already defeated Drill Mole.<LINE>
 So, you've defeated Drill Mole.<LINE>
 What a hunk of junk...<WAIT>
-Well no matter! This cannon now<LINE>
+Well, no matter! This cannon now<LINE>
 belongs to the Hige Hige Bandits!<END>
 
 
@@ -1258,28 +1258,28 @@ from the large ice wall below.<END>
 //POINTER #106 @ $1C1CE4 - STRING #106 @ $1C07AF
 
 #WRITE(GBA,$1C1CE4)
-Bomberman obtains the<LINE>
+Bomberman obtained the<LINE>
 Ice Shard!<SFX><$0C><END>
 
 
 //POINTER #107 @ $1C1CE8 - STRING #107 @ $1C07CA
 
 #WRITE(GBA,$1C1CE8)
-Bomberman obtains the<LINE>
+Bomberman obtained the<LINE>
 <NAME><$FF>!<SFX><$0C><END>
 
 
 //POINTER #108 @ $1C1CEC - STRING #108 @ $1C07E1
 
 #WRITE(GBA,$1C1CEC)
-Bomberman obtains the<LINE>
+Bomberman obtained the<LINE>
 Speedy Shoes!<SFX><$0C><END>
 
 
 //POINTER #109 @ $1C1CF0 - STRING #109 @ $1C07FD
 
 #WRITE(GBA,$1C1CF0)
-Bomberman obtains the<LINE>
+Bomberman obtained the<LINE>
 Large Medicine!<SFX><$0C><END>
 
 
@@ -1296,7 +1296,7 @@ Buy a Large Medicine?<LINE>
 //POINTER #111 @ $1C1CF8 - STRING #111 @ $1C0853
 
 #WRITE(GBA,$1C1CF8)
-Bomberman obtains the<LINE>
+Bomberman obtained the<LINE>
 Large Medicine!<SFX><$0C><END>
 
 
@@ -1314,7 +1314,7 @@ Buy an Antidote?<LINE>
 //POINTER #113 @ $1C1D00 - STRING #113 @ $1C08AF
 
 #WRITE(GBA,$1C1D00)
-Bomberman obtains the<LINE>
+Bomberman obtained the<LINE>
 Antidote!<SFX><$0C><END>
 
 
@@ -1333,7 +1333,7 @@ Buy the CoroCoro Comic?<LINE>
 //POINTER #115 @ $1C1D08 - STRING #115 @ $1C092A
 
 #WRITE(GBA,$1C1D08)
-Bomberman obtains the<LINE>
+Bomberman obtained the<LINE>
 CoroCoro Comic!<SFX><$0C><END>
 
 
@@ -1352,7 +1352,7 @@ Buy the CoroCoro Comic?<LINE>
 //POINTER #117 @ $1C1D10 - STRING #117 @ $1C09A9
 
 #WRITE(GBA,$1C1D10)
-Bomberman obtains the<LINE>
+Bomberman obtained the<LINE>
 CoroCoro Comic!<SFX><$0C><END>
 
 
@@ -1371,7 +1371,7 @@ Buy the CoroCoro Comic?<LINE>
 //POINTER #119 @ $1C1D18 - STRING #119 @ $1C0A28
 
 #WRITE(GBA,$1C1D18)
-Bomberman obtains the<LINE>
+Bomberman obtained the<LINE>
 CoroCoro Comic!<SFX><$0C><END>
 
 
@@ -1390,7 +1390,7 @@ Buy the CoroCoro Comic?<LINE>
 //POINTER #121 @ $1C1D20 - STRING #121 @ $1C0AA7
 
 #WRITE(GBA,$1C1D20)
-Bomberman obtains the<LINE>
+Bomberman obtained the<LINE>
 CoroCoro Comic!<SFX><$0C><END>
 
 
@@ -1409,7 +1409,7 @@ Buy the CoroCoro Comic?<LINE>
 //POINTER #123 @ $1C1D28 - STRING #123 @ $1C0B26
 
 #WRITE(GBA,$1C1D28)
-Bomberman obtains the<LINE>
+Bomberman obtained the<LINE>
 CoroCoro Comic!<SFX><$0C><END>
 
 
@@ -1427,7 +1427,7 @@ Buy the Miracle Cure?<LINE>
 //POINTER #125 @ $1C1D30 - STRING #125 @ $1C0B83
 
 #WRITE(GBA,$1C1D30)
-Bomberman obtains the<LINE>
+Bomberman obtained the<LINE>
 Miracle Cure!<SFX><$0C><END>
 
 
@@ -1464,11 +1464,11 @@ You already own that item.<END>
 I'm Dr. Midori's assistant, Shirou.<WAIT>
 Please! You must save Dr. Midori!<WAIT>
 She has been taken to the deepest part<LINE>
-of this dungeon. The cannon room!<WAIT>
-Along the way you will find a gate<LINE>
+of this dungeon, the cannon room!<WAIT>
+Along the way, you will find a gate<LINE>
 with slot machines on each side.<WAIT>
 Set each slot to a circle to proceed!<WAIT>
-From this computer I can lower the<LINE>
+From this computer, I can lower the<LINE>
 gates surrounding the center switch.<WAIT>
 Press that switch and then clear the<LINE>
 slot machine challenge!<END>
@@ -1482,7 +1482,7 @@ deepest part of this dungeon.<WAIT>
 Along the way you will find a door<LINE>
 with slot machines on each side.<WAIT>
 Set each slot to a circle to proceed!<WAIT>
-From this computer I can lower the<LINE>
+From this computer, I can lower the<LINE>
 gates surrounding the center switch.<WAIT>
 Press that switch and then clear the<LINE>
 slot machine challenge!<END>
@@ -1494,7 +1494,7 @@ slot machine challenge!<END>
 Please! You must save Dr. Midori!<WAIT>
 
 She has been taken to the deepest part<LINE>
-of this dungeon. The cannon room!<WAIT>
+of this dungeon, the cannon room!<WAIT>
 
 
 //POINTER #133 @ $1C1D50 - STRING #133 @ $1C0D0A
@@ -1508,7 +1508,7 @@ Map Data has been downloaded!<SFX><$0C><END>
 #WRITE(GBA,$1C1D54)
 Welcome! This is the Item Workshop.<LINE>
 <WAIT>
-Here you can combine two synthesis<LINE>
+Here, you can combine two synthesis<LINE>
 ingredients together<WAIT>
 to create entirely new items!<LINE>
 <WAIT>
@@ -1870,7 +1870,7 @@ you already defeat all of the bad guys?<END>
 Ahead is the Northern Cliffs. To the<LINE>
 west is the Ice Cave.<WAIT>
 If you want to raise your Karabons<LINE>
-quickly you should battle in a dungeon.<END>
+fast, you should battle in a dungeon.<END>
 
 
 //POINTER #179 @ $1C1E08 - STRING #179 @ $1C144B
@@ -1912,7 +1912,7 @@ laboratory if you complete it!<END>
 #WRITE(GBA,$1C1E18)
 -Midori Laboratory-<WAIT>
 Do you think that the priest Kimidori<LINE>
-Is an ancestor of Dr. Midori?<END>
+is an ancestor of Dr. Midori?<END>
 
 
 //POINTER #184 @ $1C1E1C - STRING #184 @ $1C1550
@@ -1929,7 +1929,7 @@ help you on your journey.<END>
 Bomberman became friends with<LINE>
 Karabon Poppo!<SFX_LOAD><$00><SFX><$5C><WAIT>
 
-My ability is the Remote Bomb. With it<LINE>
+My ability is the Remote Bomb. With it,<LINE>
 you can detonate bombs when you like!<WAIT>
 Set me as the active Karabon?<LINE>
 <S8><S8><S8><S8>Yes<S8><S8><S8><S8><S8><S8><S8>No
@@ -1954,7 +1954,7 @@ Set me as the active Karabon?<LINE>
 #WRITE(GBA,$1C1E2C)
 As a gift for coming to the store,<LINE>
 we're giving away a free album.<WAIT>
-Bomberman obtains the<LINE>
+Bomberman obtained the<LINE>
 Bomber Album!<SET_FLAG><$01><$09><SFX><$0C><WAIT>
 <JUMP><$04><$BF>
 <END>
@@ -1970,7 +1970,7 @@ Wow... There are so many Karabons that<LINE>
 I have never seen before!<WAIT>
 Here's a reward for taking the time to<LINE>
 show me something so amazing.<WAIT>
-Bomberman obtains the<LINE>
+Bomberman obtained the<LINE>
 Game Data 24!<SET_FLAG><$01><$59><SFX><$0C><END>
 
 
@@ -1993,35 +1993,35 @@ Synthesize items?<LINE>
 //POINTER #192 @ $1C1E3C - STRING #192 @ $1C16EE
 
 #WRITE(GBA,$1C1E3C)
-Bomberman obtains the<LINE>
+Bomberman obtained the<LINE>
 Egg!<SFX><$0C><END>
 
 
 //POINTER #193 @ $1C1E40 - STRING #193 @ $1C1705
 
 #WRITE(GBA,$1C1E40)
-Bomberman obtains the<LINE>
+Bomberman obtained the<LINE>
 Maraca!<SFX><$0C><END>
 
 
 //POINTER #194 @ $1C1E44 - STRING #194 @ $1C171D
 
 #WRITE(GBA,$1C1E44)
-Bomberman obtains the<LINE>
-Lizard's Tail!<SFX><$0C><END>
+Bomberman obtained the<LINE>
+Lizard Tail!<SFX><$0C><END>
 
 
 //POINTER #195 @ $1C1E48 - STRING #195 @ $1C1738
 
 #WRITE(GBA,$1C1E48)
-Bomberman obtains the<LINE>
+Bomberman obtained the<LINE>
 Caldera Drop!<SFX><$0C><END>
 
 
 //POINTER #196 @ $1C1E4C - STRING #196 @ $1C1754
 
 #WRITE(GBA,$1C1E4C)
-Bomberman obtains the<LINE>
+Bomberman obtained the<LINE>
 Balloon!<SFX><$0C><END>
 
 
@@ -2047,14 +2047,14 @@ You'd do well to remember that!<END>
 //POINTER #199 @ $1C1E58 - STRING #199 @ $1C180B
 
 #WRITE(GBA,$1C1E58)
-Bomberman obtains the<LINE>
+Bomberman obtained the<LINE>
 Small Twister!<SFX><$0C><END>
 
 
 //POINTER #200 @ $1C1E5C - STRING #200 @ $1C1827
 
 #WRITE(GBA,$1C1E5C)
-Bomberman obtains the<LINE>
+Bomberman obtained the<LINE>
 Bomb Kick!<SFX_EQUIPMENT><$5C><WAIT>
 Bombs can now be kicked ahead! Press<LINE>
 the B Button to halt a moving bomb.<END>
@@ -2063,7 +2063,7 @@ the B Button to halt a moving bomb.<END>
 //POINTER #201 @ $1C1E60 - STRING #201 @ $1C186B
 
 #WRITE(GBA,$1C1E60)
-Bomberman obtains the<LINE>
+Bomberman obtained the<LINE>
 Power Glove!<SFX_EQUIPMENT><$5C><WAIT>
 Press and hold the A Button on top of<LINE>
 a bomb to pick it up. Let go to throw!<WAIT>
@@ -2076,7 +2076,7 @@ riding a railcar!<END>
 //POINTER #202 @ $1C1E64 - STRING #202 @ $1C18C8
 
 #WRITE(GBA,$1C1E64)
-Bomberman obtains the<LINE>
+Bomberman obtained the<LINE>
 Radar!<SFX><$0C><WAIT>
 In dungeons, the map screen will now<LINE>
 show the direction of the boss room!<END>
@@ -2096,7 +2096,7 @@ the Radar. I hope you find it useful!<END>
 //POINTER #204 @ $1C1E6C - STRING #204 @ $1C196D
 
 #WRITE(GBA,$1C1E6C)
-Bomberman obtains the<LINE>
+Bomberman obtained the<LINE>
 <SFX_EQUIPMENT><$5C>
 Speedy Shoes!<WAIT>
 
@@ -2107,18 +2107,18 @@ speed will slightly increase!<END>
 //POINTER #205 @ $1C1E70 - STRING #205 @ $1C19B0
 
 #WRITE(GBA,$1C1E70)
-Bomberman obtains the<LINE>
+Bomberman obtained the<LINE>
 <SFX_EQUIPMENT><$5C>
 Super Shoes!<WAIT>
 
-With these you can move super fast!<LINE>
+With these, you can move super fast!<LINE>
 Walking speed is greatly increased!<END>
 
 
 //POINTER #206 @ $1C1E74 - STRING #206 @ $1C19F4
 
 #WRITE(GBA,$1C1E74)
-Bomberman obtains the<LINE>
+Bomberman obtained the<LINE>
 <SFX_EQUIPMENT><$5C>
 Hard Armor!<WAIT>
 
@@ -2129,7 +2129,7 @@ from enemies is slightly decreased.<END>
 //POINTER #207 @ $1C1E78 - STRING #207 @ $1C1A3B
 
 #WRITE(GBA,$1C1E78)
-Bomberman obtains the<LINE>
+Bomberman obtained the<LINE>
 <SFX_EQUIPMENT><$5C>
 Gold Armor!<WAIT>
 

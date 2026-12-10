@@ -141,7 +141,7 @@ Do you think I could have it?<WAIT>
 ........................<WAIT>
 
 What? You'll give it to me? Thank you!<LINE>
-Now I can finally propose!<WAIT>
+Now, I can finally propose!<WAIT>
 
 And to think, I was just about to give<LINE>
 this junk to my girlfriend instead.<WAIT>
@@ -153,7 +153,7 @@ this junk to my girlfriend instead.<WAIT>
 //POINTER #10 @ $1C51D0 - STRING #10 @ $1C21C3
 
 #WRITE(GBA,$1C51D0)
-Now I can finally propose!<LINE>
+Now, I can finally propose!<LINE>
 Thank you!<END>
 
 
@@ -184,10 +184,10 @@ I've been waiting forever!<END>
 //POINTER #13 @ $1C51DC - STRING #13 @ $1C226A
 
 #WRITE(GBA,$1C51DC)
-In the upper left part of this town<LINE>
+In the upper left part of this town,<LINE>
 there's a warehouse.<WAIT>
 
-However, it's surrounded by a cliff<LINE>
+However, it's surrounded by a cliff,<LINE>
 so no one's able to get in.<WAIT>
 
 It makes you wonder if maybe there's<LINE>
@@ -234,7 +234,7 @@ Be careful out there.<END>
 //POINTER #17 @ $1C51EC - STRING #17 @ $1C238E
 
 #WRITE(GBA,$1C51EC)
-Recently a strange building suddenly<LINE>
+Recently, a strange building suddenly<LINE>
 appeared in the desert to the east.<WAIT>
 
 There's something that looks like a<LINE>
@@ -251,7 +251,7 @@ was built by the Hige Hige Bandits.<END>
 //POINTER #19 @ $1C51F4 - STRING #19 @ $1C23FA
 
 #WRITE(GBA,$1C51F4)
-In the cave that leads to the desert<LINE>
+In the cave that leads to the desert,<LINE>
 there is a room with glowing moss.<WAIT>
 
 Glowing moss is really mysterious.<LINE>
@@ -278,13 +278,13 @@ covered with lush greenery.<END>
 
 #WRITE(GBA,$1C51FC)
 <JUMP_FLAG_SET><$02><$1E><$05><$16>
-A few days ago the village's big well<LINE>
+A few days ago, the village's big well<LINE>
 suddenly dried up...<WAIT>
 
 If something isn't done about it<LINE>
 quickly, it could be really bad.<WAIT>
 
-Recently a strange spaceship landed<LINE>
+Recently, a strange spaceship landed<LINE>
 in the desert to the south.<WAIT>
 
 Do you think that might have<LINE>
@@ -347,7 +347,7 @@ his medicine is sure to cure it!<END>
 
 #WRITE(GBA,$1C5214)
 If you win the Karabon Race that's<LINE>
-held at the sports gym next door<WAIT>
+held at the sports gym next door,<WAIT>
 
 you'll receive the Karabon who<LINE>
 specializes in dashing, Pan!<WAIT>
@@ -383,7 +383,7 @@ Hm? You want a Miracle Cure?<WAIT>
 Well, in order to make that I'm going<LINE>
 to need some fresh water.<WAIT>
 
-Right now the well is dry, so it's<LINE>
+Right now, the well is dry, so it's<LINE>
 impossible for me to make you one.<END>
 
 
@@ -482,13 +482,13 @@ It's hot out there, so be careful.<END>
 //POINTER #38 @ $1C5240 - STRING #38 @ $1C29CB
 
 #WRITE(GBA,$1C5240)
-Rumor has it that on this planet<LINE>
+Rumor has it that on this planet,<LINE>
 there's a sanctuary for signposts.<WAIT>
 
-Personally I'm not really sure what<LINE>
+Personally, I'm not really sure what<LINE>
 that means but...<WAIT>
 
-Apparently it's just a place with lots<LINE>
+Apparently, it's just a place with lots<LINE>
 of signposts everywhere.<END>
 
 
@@ -528,7 +528,7 @@ don't also move underground...<END>
 //Ah, you're one of the Jetters! Recently<LINE>
 //a building appeared in the desert.<WAIT>
 
-You're one of the Jetters! Recently<LINE>
+You're one of the Jetters! Recently,<LINE>
 a building appeared in the desert.<WAIT>
 
 I was curious, so I snuck over and<LINE>
@@ -544,14 +544,14 @@ infrared sensor traps!<END>
 Do you know of the Karabon named<LINE>
 Eel? If you utilize Eel's power,<WAIT>
 
-infrared sensors won't detect you so<LINE>
+infrared sensors won't detect you, so<LINE>
 you can advance without being caught.<END>
 
 
 //POINTER #43 @ $1C5254 - STRING #43 @ $1C2B94
 
 #WRITE(GBA,$1C5254)
-In the middle of this lake a beautiful<LINE>
+In the middle of this lake, a beautiful<LINE>
 red flower blooms.<WAIT>
 
 If you add the red flower to a bottle,<LINE>
@@ -617,13 +617,13 @@ the Ring!<SFX><$0C>
 <SET_FLAG><$01><$28>
 <SET_FLAG><$02><$23><WAIT>
 
-Hopefully you find a use for it...<END>
+Hopefully, you find a use for it...<END>
 
 
 //POINTER #47 @ $1C5264 - STRING #47 @ $1C2D89
 
 #WRITE(GBA,$1C5264)
-Hopefully you find a use for it...<END>
+Hopefully, you find a use for it...<END>
 
 
 //POINTER #48 @ $1C5268 - STRING #48 @ $1C2D9B
@@ -678,7 +678,7 @@ Welcome to Deza Town!<END>
 #WRITE(GBA,$1C5278)
 Welcome to Deza Town!<WAIT>
 
-If you own the Signpost Spectacles you<LINE>
+If you own the Signpost Spectacles, you<LINE>
 should go to the desert's northeast.<END>
 
 
@@ -733,14 +733,14 @@ Bomberman built a Signpost!<END>
 
 #WRITE(GBA,$1C5294)
 <JUMP_FLAG_SET><$01><$2F><$05><$3C>
-Here you can find the underground<LINE>
+Here, you can find the underground<LINE>
 waterway. Up ahead is Deza Town.<END>
 
 
 //POINTER #60 @ $1C5298 - STRING #60 @ $1C2F94
 
 #WRITE(GBA,$1C5298)
-Here you can find the underground<LINE>
+Here, you can find the underground<LINE>
 waterway. Up ahead is Deza Town.<WAIT>
 
 Ah, Mr. Bomberman.<LINE>
@@ -764,7 +764,7 @@ Ibushi on the planet Nonbiri, it became<LINE>
 destiny that we would meet here.<WAIT>
 
 For fulfilling Ibushi's request and<LINE>
-sharing signposts with the world<WAIT>
+sharing signposts with the world,<WAIT>
 
 you have our deepest gratitude.<LINE>
 To show our appreciation for your<WAIT>
@@ -922,7 +922,7 @@ with the signpost beside me.
 #WRITE(GBA,$1C52D4)
 <JUMP_FLAG_SET><$02><$25><$05><$4C>
 Are you looking for a challenge?<LINE>
-If you can win the Karabon Race<WAIT>
+If you can win the Karabon Race,<WAIT>
 
 then you'll be awarded with Pan,<LINE>
 the super fast dashing Karabon!<WAIT>
@@ -999,7 +999,7 @@ Bomberman became friends with<LINE>
 Karabon Pan!<SFX_LOAD><$00><SFX><$5C><WAIT>
 
 My ability is Dash!<LINE>
-While holding down the B Button<WAIT>
+While holding down the B Button,<WAIT>
 
 you'll be able to dash very quickly.<LINE>
 Let's give it our all from now on!<WAIT>
@@ -1087,7 +1087,7 @@ it doesn't seem life threatening...<WAIT>
 The medicine man in Sando Village<LINE>
 makes a medicine called Miracle Cure.<WAIT>
 
-Apparently it's really powerful and<LINE>
+Apparently, it's really powerful and<LINE>
 can cure almost anything!<WAIT>
 
 I'm begging you, please go to Sando<LINE>
@@ -1236,10 +1236,10 @@ You're pretty observant.<WAIT>
 I usually have some fun by messing<LINE>
 with people who pass by.<WAIT>
 
-But lately not many people have been<LINE>
+But lately, not many people have been<LINE>
 walking by here, so it's been boring.<WAIT>
 
-Anyway, since I have free time I'll<LINE>
+Anyway, since I have free time, I'll<LINE>
 come with you! It'll be fun, right?<END>
 
 
@@ -1331,7 +1331,7 @@ energy from a control crystal in<LINE>
 order to power its attack.<WAIT>
 
 But the crystal is missing, and<LINE>
-without it the cannon won't work.<WAIT>
+without it, the cannon won't work.<WAIT>
 
 If the crystal isn't installed, this<LINE>
 //thing is nothing but a hunk of garbage!<END>
@@ -1378,7 +1378,7 @@ Signpost Spectacles!?<WAIT>
 Then... Are you that legendary<LINE>
 Bomberman the legends speak of?<WAIT>
 
-Well that changes everything! I'll<LINE>
+Well, that changes everything! I'll<LINE>
 open the passage for you right away!<WAIT>
 
 <EVENT><$00><SET_FLAG><$02><$41>
@@ -1439,7 +1439,7 @@ start again from the beginning.
 Congratulations!<LINE>
 You did well to figure this out.<WAIT>
 
-Well then, for your reward I will open<LINE>
+Well then, for your reward, I will open<LINE>
 the door to the King's Chamber.<WAIT>
 
 <SET_FLAG><$02><$53><NEXT>
@@ -1518,7 +1518,7 @@ thoughts and think about it carefully.
 //POINTER #125 @ $1C539C - STRING #125 @ $1C416B
 
 #WRITE(GBA,$1C539C)
-Go 4 to the right to then talk<LINE>
+Go 4 to the right, then talk<LINE>
 to the signpost above!<END>
 
 
@@ -1545,7 +1545,7 @@ from both sides, huh?<WAIT>
 Which one are you going to pick?<LINE>
 Unfortunately, you can't have both.<WAIT>
 
-There just no way to get close to two<LINE>
+There's just no way to get close to two<LINE>
 of them at the same time.<END>
 
 
@@ -1730,7 +1730,7 @@ In their song, the Signpost Chorus<LINE>
 all together, altogether...<WAIT>
 
 The Chorus has how many members?<LINE>
-    12    13    14<PROMPT_3><$00><$02><$06><$02><$0C><$02><$05><$93><$05><$93><$05><$94>
+<S8>12<S8><S8><S8><S8><S6>13<S8><S8><S8><S8><S6>14<PROMPT_3><$00><$02><$06><$02><$0C><$02><$05><$93><$05><$93><$05><$94>
 
 
 //POINTER #147 @ $1C53F4 - STRING #147 @ $1C4586
@@ -1739,7 +1739,7 @@ The Chorus has how many members?<LINE>
 Wrong!<LINE>
 You should have paid more attention...<WAIT>
 
-Now you'll have to try again!<WAIT>
+Now, you'll have to try again!<WAIT>
 
 <EVENT><$01><NEXT>
 
@@ -1850,7 +1850,7 @@ No entry~ No entry~<LINE>
 No entry for yoooou~<WAIT>
 
 Only those with the Queen's<LINE>
-permission, can enter here.<END>
+permission can enter here.<END>
 
 
 //POINTER #160 @ $1C5428 - STRING #160 @ $1C482F
@@ -1859,7 +1859,7 @@ permission, can enter here.<END>
 No entry~ No en-... Hm?<LINE>
 You have the queen's permission?<WAIT>
 
-Well then I guess you can pass.<LINE>
+Well then, I guess you can pass.<LINE>
 Open sesame!<SET_FLAG><$02><$46><END>
 
 
@@ -1915,7 +1915,7 @@ Exactly what though, I'm not sure...<END>
 //POINTER #167 @ $1C5444 - STRING #167 @ $1C4955
 
 #WRITE(GBA,$1C5444)
-It seems like no matter where you go<LINE>
+It seems like no matter where you go,<LINE>
 some people always get in your way.<WAIT>
 Huh? I'm in your way right now?<LINE>
 You can't be serious... Is that a joke?<END>
@@ -1981,7 +1981,7 @@ Shouldn't you be super old?<END>
 They say there is a legendary Karabon<LINE>
 on the planet Nonbiri.<WAIT>
 
-Apparently the dungeon that Karabon<LINE>
+Apparently, the dungeon that Karabon<LINE>
 is in is hidden near a place that<WAIT>
 
 has a lot of chickens...<END>
@@ -2031,7 +2031,7 @@ the sign post that is 2 below me.<END>
 //POINTER #178 @ $1C5470 - STRING #178 @ $1C4BCD
 
 #WRITE(GBA,$1C5470)
-Ah, it's Mr. Bomeberman!<LINE>
+Ah, it's Mr. Bomberman!<LINE>
 Check 5 to the left of me.<END>
 
 
@@ -2039,10 +2039,12 @@ Check 5 to the left of me.<END>
 
 #WRITE(GBA,$1C5474)
 2 above me...<LINE>
-Or rather 3 to the right...<WAIT>
+No wait, 3 to the right...<WAIT>
 
-But there's nothing there? Perhaps<LINE>
-talk to the one below that.<END>
+No, that's not it either... Huh?<LINE>
+Where was it again...?<WAIT>
+
+Forget it. Go ask the guy below me.<END>
 
 
 //POINTER #180 @ $1C5478 - STRING #180 @ $1C4C34
@@ -2054,32 +2056,32 @@ He's always relying on me.<WAIT>
 As a signpost, you'd hope that he at<LINE>
 least directs people correctly.<WAIT>
 
-Anyway, enough of that.<LINE>
-In front of me and 2nd to the right.<END>
+Anyway, enough of that. It's<LINE>
+2 to the right of the guy above me.<END>
 
 
 //POINTER #181 @ $1C547C - STRING #181 @ $1C4C94
 
 #WRITE(GBA,$1C547C)
-Hahaha, of course he forgot that<LINE>
-it was actually 2nd to the left.<WAIT>
+Hahaha, so the guy 2 to my left<LINE>
+forgot again, huh?<WAIT>
 
-Next, from the podium at the very<LINE>
-top, 3 to the left.<END>
+Next, ask the one 3rd from the left<LINE>
+in the very top row.<END>
 
 
 //POINTER #182 @ $1C5480 - STRING #182 @ $1C4CCD
 
 #WRITE(GBA,$1C5480)
-Talk with the one that is left and up<LINE>
-from me.<END>
+Talk with the one that is left and<LINE>
+down from me.<END>
 
 
 //POINTER #183 @ $1C5484 - STRING #183 @ $1C4CE6
 
 #WRITE(GBA,$1C5484)
 Next up is the one that is 3rd<LINE>
-from the left at the very bottom.<WAIT>
+from the right in the very bottom row.<WAIT>
 
 By the way! Of the three signposts<LINE>
 with ribbons, which one do you like?<WAIT>
@@ -2094,14 +2096,14 @@ Heh heh heh... It's a secret!<END>
 ............<LINE>
 ............<WAIT>
 
-.....The podium....<LINE>
-......at the top....<WAIT>
+.....The very top....<LINE>
+......row....<WAIT>
 
 ....from the left...<LINE>
 ............<WAIT>
 
 ............<LINE>
-....5....<END>
+....5th....<END>
 
 
 //POINTER #185 @ $1C548C - STRING #185 @ $1C4DE9
@@ -2144,8 +2146,8 @@ Flirting with those two women.<WAIT>
 He's such a womanizer...<LINE>
 But also so lucky. I'm kind of jealous...<WAIT>
 
-Next you should head 2 to the left,<LINE>
-then all of the way up.<END>
+Next, you should head 2 to the left,<LINE>
+then all the way up.<END>
 
 
 //POINTER #188 @ $1C5498 - STRING #188 @ $1C4F3C
@@ -2218,11 +2220,11 @@ He should stop wasting his money.<END>
 //POINTER #193 @ $1C54AC - STRING #193 @ $1C50CB
 
 #WRITE(GBA,$1C54AC)
-Long ago there was a thriving village<LINE>
+Long ago, there was a thriving village<LINE>
 in this area.<WAIT>
 
 Lots of people lived there happily,<LINE>
-but when the land turned to desert<WAIT>
+but when the land turned to desert,<WAIT>
 
 most people had no choice but to move<LINE>
 away to Deza Town. However...<WAIT>

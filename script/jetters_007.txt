@@ -43,7 +43,7 @@ If only bombs could generate wind...<END>
 
 #WRITE(GBA,$1CA200)
 When the turbines have been activated<LINE>
-by wind you can use the moving<WAIT>
+by wind, you can use the moving<WAIT>
 
 platform to cross to the other side.<END>
 
@@ -54,7 +54,7 @@ platform to cross to the other side.<END>
 Old man Ibushi often comes around here<LINE>
 to chop down trees.<WAIT>
 
-Apparently he uses the wood to make<LINE>
+Apparently, he uses the wood to make<LINE>
 sing posts or something like that.<END>
 
 
@@ -81,7 +81,7 @@ My, young people today. You all wear<LINE>
 such strange clothes...<WAIT>
 
 Come to think of it, just the other day<LINE>
-by the Sun Temple to the east<WAIT>
+by the Sun Temple to the east,<WAIT>
 
 there was a group of strangely dressed<LINE>
 folks, or so I heard...<WAIT>
@@ -162,16 +162,16 @@ CoroCoro Comic in!<END>
 //POINTER #13 @ $1CA22C - STRING #13 @ $1C7BCA
 
 #WRITE(GBA,$1CA22C)
-In the northern part of this forest<LINE>
+In the northern part of this forest,<LINE>
 you will find the Ice Cave.<WAIT>
 
-Inside the cave there is a massive<LINE>
+Inside the cave, there is a massive<LINE>
 mound of ice.<WAIT>
 
 Ice from that mound seems to melt at<LINE>
 a very slow rate.<WAIT>
 
-Which reminds me, on top of the mound<LINE>
+Which reminds me, on top of the mound,<LINE>
 there's some sort of red object...<END>
 
 
@@ -214,7 +214,7 @@ determines how far you'll fly.<END>
 If you want to go to Foress Town,<LINE>
 go north from the Sun Temple.<WAIT>
 
-If you go past the cliffs to the east<LINE>
+If you go past the cliffs to the east,<LINE>
 you'll find Ibushi's...<WAIT>
 
 Sing post?<LINE>
@@ -230,7 +230,7 @@ Well anyway, you'll see.<END>
 If you want to go to Foress Town,<LINE>
 go north from the Sun Temple.<WAIT>
 
-If you go past the cliffs to the east<LINE>
+If you go past the cliffs to the east,<LINE>
 you'll come across Ibushi's...<WAIT>
 
 Sing post...?<LINE>
@@ -244,7 +244,7 @@ not it either... Well anyway, you'll see.<END>
 <JUMP_FULL_HEALTH><$07><$6C>Oh! You aren't hurt, are you?<LINE>
 Sit still for a second...<WAIT>
 
-<HEAL><SFX><$30>Alright, with this you should be fine.<LINE>
+<HEAL><SFX><$30>Alright, with this, you should be fine.<LINE>
 Don't do anything reckless out there.<END>
 
 
@@ -266,7 +266,7 @@ arrive at Foress Town.<END>
 
 #WRITE(GBA,$1CA250)
 Have you seen the small buds growing<LINE>
-outside? If you water them<WAIT>
+outside? If you water them,<WAIT>
 
 they will grow into a special type<LINE>
 of ivy!<WAIT>
@@ -301,7 +301,7 @@ On the way here, did you see a picture<LINE>
 of a bird drawn on the ground?<WAIT>
 
 They call that the Sun Wing. If you<LINE>
-step into the center of the picture<WAIT>
+step into the center of the picture,<WAIT>
 
 it's supposed to be able to move you<LINE>
 to the center of another bird picture.<WAIT>
@@ -365,7 +365,7 @@ It's installed into the Beam Cannon!<END>
 //POINTER #30 @ $1CA270 - STRING #30 @ $1C8177
 
 #WRITE(GBA,$1CA270)
-Lately I've seen a number of strange<LINE>
+Lately, I've seen a number of strange<LINE>
 people enter the Sun Temple.<WAIT>
 
 The inside of that temple is full of<LINE>
@@ -388,7 +388,7 @@ could be all play and no work...<END>
 After everything that happened, I was<LINE>
 scolded really badly by my mother...<WAIT>
 
-But it's my own fault. Next time I'll<LINE>
+But it's my own fault. Next time, I'll<LINE>
 play in Tornado Cave to the south.<WAIT>
 
 When the tornado there hits a wall, it<LINE>
@@ -415,7 +415,7 @@ probably ask her to open it for you!<END>
 //POINTER #35 @ $1CA284 - STRING #35 @ $1C82EA
 
 #WRITE(GBA,$1CA284)
-<JUMP_FLAG_SET><$02><$74><$07><$24>In Morimori Forest to the south there<LINE>
+<JUMP_FLAG_SET><$02><$74><$07><$24>In Morimori Forest to the south, there<LINE>
 is a place called Tornado Cave.<WAIT>
 
 Inside of there, a tiny tornado whirls<LINE>
@@ -448,7 +448,7 @@ Don't go doing anything reckless now.<END>
 
 #WRITE(GBA,$1CA290)
 The extremely powerful Beam Cannon<LINE>
-is inside of the Sun Temple.<WAIT>
+is inside the Sun Temple.<WAIT>
 
 As a result, traps have been set up<LINE>
 all over the temple for protection.<WAIT>
@@ -461,7 +461,7 @@ get their hands on it!<END>
 
 #WRITE(GBA,$1CA294)
 For the purpose of keeping intruders<LINE>
-from infiltrating the Sun Temple<WAIT>
+from infiltrating the Sun Temple,<WAIT>
 
 a whole bunch of dangerous traps have<LINE>
 been set up inside. An especially<WAIT>
@@ -502,7 +502,7 @@ Builder of signposts.<WAIT>
 Thank you for building all of those<LINE>
 signposts! Ibushi is getting up there<WAIT>
 
-in years so it's not easy for him to<LINE>
+in years, so it's not easy for him to<LINE>
 build them in far away places.<END>
 
 
@@ -518,7 +518,7 @@ build them in far away places.<END>
 Be careful not to fall over the edge!<WAIT>
 
 Hey, did you know? On Planet Nonbiri,<LINE>
-if you give a woman a Blue Flower<WAIT>
+if you give a woman a Blue Flower,<WAIT>
 
 that means you're proposing to her!<END>
 
@@ -537,9 +537,9 @@ East: Aqua Village<LINE>
 North: Ibushi's House<WAIT>
 
 Did you fill the Karabon Encyclopedia?<LINE>
-If you manage to complete it all<WAIT>
+If you manage to complete it all,<WAIT>
 
-You should go back and show it to the<LINE>
+you should go back and show it to the<LINE>
 Karabon researcher.<END>
 
 
@@ -584,7 +584,7 @@ mysterious Funifuni Mushrooms.<END>
 
 #WRITE(GBA,$1CA2CC)
 If you head north, look out for the<LINE>
-mysterious Funifuni Mushrooms<WAIT>
+mysterious Funifuni Mushrooms.<WAIT>
 
 There are three secret hearts hidden<LINE>
 about. How many have you found?<END>
@@ -647,14 +647,14 @@ Did you know that?<END>
 
 #WRITE(GBA,$1CA2E8)
 <JUMP_FLAG_SET><$01><$2F><$07><$3D>The Northern Cliffs are ahead. They're<LINE>
-dangerous so you should stay away!<END>
+dangerous, so you should stay away!<END>
 
 
 //POINTER #61 @ $1CA2EC - STRING #61 @ $1C8859
 
 #WRITE(GBA,$1CA2EC)
 The northern cliffs are ahead. They're<LINE>
-dangerous so you should stay away!<WAIT>
+dangerous, so you should stay away!<WAIT>
 
 By the way... That man at synthesis<LINE>
 workshop seems pretty suspicious...<WAIT>
@@ -677,7 +677,7 @@ There's a place to synthesize items<LINE>
 inside the Moon Temple.<WAIT>
 
 Each time you level up Karabons that<LINE>
-alter the timing of bomb detonations<WAIT>
+alter the timing of bomb detonations,<WAIT>
 
 they become a little bit stronger!<LINE>
 <END>
@@ -714,7 +714,7 @@ doing a time warp...<WAIT>
 
 //But thankfully it appears that we've<LINE>
 //arrived without any trouble! myu~<WAIT>
-Thankfully we've arrived without<LINE>
+Thankfully, we've arrived without<LINE>
 losing any limbs myu~!<WAIT>
 
 //So here we are, on the planet Nonbiri<LINE>
@@ -796,17 +796,17 @@ signposts! Thank you so much!<WAIT>
 You must really understand the way of<LINE>
 the signpost. I want you to have this.<WAIT>
 
-Bomberman obtains the<LINE>
+Bomberman obtained the<LINE>
 <SFX><$0C><SET_FLAG><$02><$70><SET_FLAG><$01><$2F>Signpost Spectacles!<WAIT>
 
-With those you will be able to see<LINE>
+With those, you will be able to see<LINE>
 the true feelings of a signpost.<END>
 
 
 //POINTER #70 @ $1CA310 - STRING #70 @ $1C8CC7
 
 #WRITE(GBA,$1CA310)
-With your help, Signposts have been<LINE>
+With your help, signposts have been<LINE>
 spread far and wide.<WAIT>
 
 Thank you, Bomberman!<END>
@@ -815,7 +815,7 @@ Thank you, Bomberman!<END>
 //POINTER #71 @ $1CA314 - STRING #71 @ $1C8CF3
 
 #WRITE(GBA,$1CA314)
-<JUMP_FLAG_SET><$02><$71><$07><$48>For many generations my family has<LINE>
+<JUMP_FLAG_SET><$02><$71><$07><$48>For many generations, my family has<LINE>
 been very poor...<WAIT>
 
 Up until my father's generation,<LINE>
@@ -875,7 +875,7 @@ Now go put it back where you found it!<END>
 #WRITE(GBA,$1CA320)
 <JUMP_FLAG_SET><$02><$75><$07><$4C><JUMP_FLAG_SET><$02><$73><$07><$4B><SET_FLAG><$02><$72>........................<WAIT>
 
-A while ago my children went out to<LINE>
+A while ago, my children went out to<LINE>
 play, but they still haven't returned...<WAIT>
 
 You don't think they might have gone<LINE>
@@ -949,14 +949,14 @@ Then we really should get going soon...<END>
 <JUMP_FLAG_SET><$02><$74><$07><$53>The Sun Temple to the west of Foress<LINE>
 Town is a very sacred location.<WAIT>
 
-Because of that, ordinary people such<LINE>
-as yourself can't just simply enter...<WAIT>
+Because of that, ordinary people, such<LINE>
+as yourself, can't just simply enter...<WAIT>
 
 However, if you can get your hands on<LINE>
 a Blue Flower that grows on<WAIT>
 
 the mountain that is to the west<LINE>
-of the Morimori Forest to the south<WAIT>
+of the Morimori Forest to the south,<WAIT>
 
 then I can help you get into the<LINE>
 Sun Temple.<END>
@@ -968,7 +968,7 @@ Sun Temple.<END>
 That... That's a Blue Flower!<WAIT>
 
 So, there's something you need to do<LINE>
-at the Sun Temple? In that case<WAIT>
+at the Sun Temple? In that case,<WAIT>
 
 I will activate the Sun Wings for you.<END>
 
@@ -1020,7 +1020,7 @@ Here we go!<END>
 Now that I've got what I wanted, I'll<LINE>
 be returning to the present day.<WAIT>
 
-Then isn't the end, Mighty. I'll be<LINE>
+This isn't the end, Mighty. I'll be<LINE>
 waiting for you on my battleship!<WAIT>
 
 Mwahahahahaha......<END>
@@ -1049,14 +1049,14 @@ it turns left and proceeds forward!<END>
 Hello, this is Birdy. It appears you've<LINE>
 infiltrated the Armor Joe battleship.<WAIT>
 
-Before long we will be arriving<LINE>
+Before long, we will be arriving<LINE>
 there as well.<WAIT>
 
 Until then, give the interior of the<LINE>
 battleship a look around.<WAIT>
 
 You're always handling things on your<LINE>
-own, but this time let us help!<WAIT>
+own, but this time, let us help!<WAIT>
 
 We won't allow you to do everything<LINE>
 yourself again!<PAUSE>
@@ -1102,14 +1102,14 @@ Explain Bomber Hall?<LINE>
 //POINTER #93 @ $1CA36C - STRING #93 @ $1C9591
 
 #WRITE(GBA,$1CA36C)
-Here you can evaluate your skill<LINE>
+Here, you can evaluate your skill<LINE>
 in battling against enemies.<WAIT>
 
 The goal is to clear all 5 floors and<LINE>
 make it to the end.<WAIT>
 
 If you place bombs carelessly and<LINE>
-blow up items it will hurt your score.<WAIT>
+blow up items, it will hurt your score.<WAIT>
 
 Defeating multiple enemies at once is<LINE>
 the key to victory!<WAIT>
@@ -1413,10 +1413,10 @@ has been activated!<END>
 //POINTER #128 @ $1CA3F8 - STRING #128 @ $1C9BFE
 
 #WRITE(GBA,$1CA3F8)
--Shell Minigame-<LINE>
+-Kai-Man Minigame-<LINE>
 Current High Score: <NUMBER0>:<NUMBER1_2DIGIT><WAIT>
 
-Play the Shell Minigame?<LINE>
+Play the Kai-Man Minigame?<LINE>
 <S8><S8><S8><S8>Yes<S8><S8><S8><S8><S8><S8><S8>No
 <PROMPT_YES><$03><$02><$0C><$02><$07><$81><$07><$83><END>
 

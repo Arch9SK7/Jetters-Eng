@@ -107,7 +107,7 @@ Welcome to Lava City.<END>
 Thank god!<LINE>
 I was beginning to lose hope...<WAIT>
 
-We were captured for a few days and<LINE>
+We were captured for days and<LINE>
 ran out of water... We had to drink...<WAIT>
 
 You don't want to know.<LINE>
@@ -144,7 +144,7 @@ would happen if you were too late...<END>
 Thank god!<LINE>
 I was beginning to lose hope...<WAIT>
 
-We were captured for a few days and-<LINE>
+We were captured for days and-<LINE>
 (Wait, we're the 2nd group?)<WAIT>
 
 Ahem. We're all saved!<LINE>
@@ -196,7 +196,7 @@ Lava City!<END>
 //Oh wait, wrong script...<WAIT>
 
 //She's being held inside the TV Station.<LINE>
-//It's the largest building in the East.<WAIT>
+//It's the largest building in the east.<WAIT>
 
 //Anyways, get the Caldera Drop...<LINE>
 //Make the Aqua Bomb, and save Akane.<WAIT>
@@ -252,7 +252,7 @@ debut. There's no way I'm selling this.<WAIT>
 //and help me rescue<LINE>
 //Doctor Chrono?<WAIT>
 Now that everyone in the city is<LINE>
-saved. We need to rescue Dr. Chrono.<WAIT>
+saved, we need to rescue Dr. Chrono.<WAIT>
 
 //In the past I had worked there as<LINE>
 //his assistant.<WAIT>
@@ -289,8 +289,8 @@ I have the switch for the gate! *boop*<END>
 #WRITE(GBA,$1C7698)
 //Chrono Laboratory is located at the<LINE>
 //NorthWest corner of the Volcano Area.<WAIT>
-The Lab is located in the Northwest<LINE>
-corner of the Volacano Area.<WAIT>
+The Lab is located in the northwest<LINE>
+corner of the Volcano Area.<WAIT>
 
 Come on, let's hurry and go save<LINE>
 the Doctor!<END>
@@ -300,7 +300,7 @@ the Doctor!<END>
 
 #WRITE(GBA,$1C769C)
 <JUMP_FULL_HEALTH><$06><$65>
-h my, are you injured? Please let<LINE>
+Oh my, are you injured? Please let<LINE>
 me have a look...<WAIT>
 
 <HEAL><SFX><$30>
@@ -315,7 +315,7 @@ Don't you feel good? Cha-Cha-Cha!<END>
 The mechanism for opening the door to<LINE>
 Dr. Chrono's Laboratory is located<WAIT>
 
-inside the powerplant that that is<LINE>
+inside the powerplant that is<LINE>
 next door to the lab.<WAIT>
 
 However, it looks like the Hige Hige<LINE>
@@ -340,11 +340,11 @@ a lot of courage.<END>
 It wasn't long ago that the Bandits<LINE>
 showed up here.<WAIT>
 
-Right after arriving they headed<LINE>
+Right after arriving, they headed<LINE>
 towards Dr. Chrono's Laboratory<WAIT>
 
-and occupied Lava City which is<LINE>
-East of here!<END>
+and occupied Lava City, which is<LINE>
+east of here!<END>
 
 
 //POINTER #18 @ $1C76AC - STRING #18 @ $1C5BA5
@@ -359,10 +359,10 @@ East of here!<END>
 //That must be the reason that the Hige<LINE>
 //Hige Bandits are targeting him...<END>
 
-The North part of the Volcano Area<LINE>
+The north part of the Volcano Area<LINE>
 is where Dr. Chrono developed many<WAIT>
 
-inventions. With his latest being<LINE>
+inventions, with his latest being<LINE>
 the Time Driver!<WAIT>
 
 That's probably why the Bandits<LINE>
@@ -388,7 +388,7 @@ Lava City TV Station!<WAIT>
 Please save my idol!<WAIT>
 
 I wouldn't have left Akane if<LINE>
-I was Mayor...<END>
+I was the Mayor...<END>
 
 
 //POINTER #20 @ $1C76B4 - STRING #20 @ $1C5C67
@@ -431,7 +431,7 @@ But then, somebody had to go and call<LINE>
 for help, right?<WAIT>
 
 Right now, the Hige Hige Bandits have<LINE>
-control of Lava City to the East.<WAIT>
+control of Lava City to the east.<WAIT>
 
 The remaining citizens are being held<LINE>
 captive inside the buildings.<WAIT>
@@ -442,7 +442,7 @@ the captured citizens!<WAIT>
 In order to get into Lava City,<LINE>
 you'll need this card key.<WAIT>
 
-Bomberman obtains the<LINE>
+Bomberman obtained the<LINE>
 <SFX><$0C>
 <SET_FLAG><$02><$91>
 <SET_FLAG><$01><$2A>
@@ -451,12 +451,12 @@ Card Key!<WAIT>
 //To reach Lava City, leave this building<LINE>
 //and follow the road directly East.<WAIT>
 Leave this building and follow the<LINE>
-road East to reach Lava City.<WAIT>
+road east to reach Lava City.<WAIT>
 
 //The Hige Hige Bandits will be waiting<LINE>
 //inside of the buildings, so be careful!<END>
 Those Bandits are waiting inside the<LINE>
-buildings so be careful!<END>
+buildings, so be careful!<END>
 
 
 //POINTER #23 @ $1C76C0 - STRING #23 @ $1C5E3E
@@ -479,14 +479,14 @@ Thank you so much!<END>
 //POINTER #25 @ $1C76C8 - STRING #25 @ $1C5E88
 
 #WRITE(GBA,$1C76C8)
-Dr. Chrono who lives in the North<LINE>
-part of the Volcano Area<WAIT>
+Dr. Chrono, who lives in the north<LINE>
+part of the Volcano Area,<WAIT>
 
 is currently conducting research<LINE>
 related to time travel.<WAIT>
 
-Recently he successfully completed an<LINE>
-invention dubbed the Time Engine.<WAIT>
+Recently, he successfully completed<LINE>
+an invention dubbed the Time Engine.<WAIT>
 
 It's really exciting news!<END>
 
@@ -600,7 +600,7 @@ monsters still roam the city...<END>
 #WRITE(GBA,$1C76EC)
 //Just recently, Lava City to the East<LINE>
 //was occupied by the Hige Hige Bandits!<WAIT>
-Lava City to the East is occupied<LINE>
+Lava City to the east is occupied<LINE>
 by the Hige Hige Bandits!<WAIT>
 
 //They've also attacked the Chrono<LINE>
@@ -672,14 +672,14 @@ heard some Game Data are quite rare.<END>
 //be used to cross over, but the flames<LINE>
 //have currently made it impossible...<END>
 
-//The East and West sides of Lava City<LINE>
+//The east and west sides of Lava City<LINE>
 //are separated by a building...<WAIT>
 
 //Since the last eruption burned down the<LINE>
 //whole city, the city was split into two.<WAIT>
 
 A building now separates the<LINE>
-East and West sides of Lava City...<WAIT>
+east and west sides of Lava City...<WAIT>
 
 The Mayor said it was to prevent fire<LINE>
 from spreading. What a load of bull.<WAIT>
@@ -694,7 +694,7 @@ I even have to pay a toll!<END>
 #WRITE(GBA,$1C7708)
 //The passage North of this building<LINE>
 //leads to Caldera Lake.<WAIT>
-The passage up North leads to<LINE>
+The passage up north leads to<LINE>
 Caldera Lake.<WAIT>
 
 //Beneath Caldera Lake there is said<LINE>
@@ -735,7 +735,7 @@ I wonder how everyone else is doing...<END>
 #WRITE(GBA,$1C7714)
 <JUMP_FLAG_SET><$02><$62><$06><$2D>
 The biggest building in the city's <LINE>
-East side is the TV station.<WAIT>
+east side is the TV station.<WAIT>
 
 Inside of that TV Station is a Karabon<LINE>
 with a special ability that<WAIT>
@@ -754,10 +754,10 @@ side is the TV station.<END>
 //POINTER #46 @ $1C771C - STRING #46 @ $1C6458
 
 #WRITE(GBA,$1C771C)
-When Dr. Chrono's lab was attacked<LINE>
+When Dr. Chrono's lab was attacked,<LINE>
 a Karabon escaped to Lava City.<WAIT>
 
-However, after reaching the city it<LINE>
+However, after reaching the city, it<LINE>
 was captured by the Hige Hige Bandits.<END>
 
 
@@ -794,11 +794,11 @@ those bandits appear to be safe!<END>
 
 #WRITE(GBA,$1C772C)
 //This is Lava City's West side.<WAIT>
-This is the West side of Lava City.<WAIT>
+This is the west side of Lava City.<WAIT>
 
 //The underground passage to the North<LINE>
 //will take you to Caldera Lake.<WAIT>
-The underground passage up North<LINE>
+The underground passage up north<LINE>
 will take you to Caldera Lake.<WAIT>
 
 However, the overseer of the passage<LINE>
@@ -829,10 +829,10 @@ Don't overdo it now.<END>
 //You can get to the Volcano Area<LINE>
 //through a passage in the East side.<END>
 
-Going West will take you to<LINE>
+Going west will take you to<LINE>
 Caldera Lake.<WAIT>
 
-While going East will take you to<LINE>
+While going east will take you to<LINE>
 the Volcano Area.<END>
 
 
@@ -901,8 +901,8 @@ You must have a lot of free time...<WAIT>
 
 ...Ah! You're one of the Jetters, aren't<LINE>
 you? Doctor Chrono's laboratory is<WAIT>
-//Ah! You're one of the Jetters aintcha?<LINE>
-//The Doc's Lab's Northwest.<WAIT>
+//Ah! You're one of the Jetters, aintcha?<LINE>
+//The Doc's Lab's northwest.<WAIT>
 
 located in the NorthWest portion of<LINE>
 this Volcano Area.<WAIT>
@@ -912,7 +912,7 @@ can't be hurt by fire, so watch out!<WAIT>
 //Not sure why people upgrade their<LINE>
 //iXtinguishers... It's all the same...<WAIT>
 
-//Supposedly the latest model can kill<LINE>
+//Supposedly, the latest model can kill<LINE>
 //those lizards 0.1 seconds faster...<END>
 
 
@@ -970,7 +970,7 @@ Maybe they're future titles?<END>
 Welcome to the Game Center!<LINE>
 It costs 10 Gold to play a game.<WAIT>
 
-If you beat the high score you can<LINE>
+If you beat the high score, you can<LINE>
 win a prize!<END>
 
 
@@ -1128,16 +1128,16 @@ Bomberman built a Signpost!<END>
 
 #WRITE(GBA,$1C7784)
 <JUMP_FLAG_SET><$01><$2F><$06><$49>
-Up ahead is the Chrono Laboratory.<END>
+Up ahead is Chrono's Laboratory.<END>
 
 
 //POINTER #73 @ $1C7788 - STRING #73 @ $1C6C22
 
 #WRITE(GBA,$1C7788)
-Up ahead is the Chrono Laboratory.<WAIT>
+Up ahead is Chrono's Laboratory.<WAIT>
 
 Phew! It's really really hot! Watch out<LINE>
-for fire that occasionally jumps up!1<END>
+for fire that occasionally jumps up!<END>
 
 
 //POINTER #74 @ $1C778C - STRING #74 @ $1C6C55
@@ -1151,11 +1151,11 @@ Danger! No swimming!<END>
 //POINTER #75 @ $1C7790 - STRING #75 @ $1C6C73
 
 #WRITE(GBA,$1C7790)
-This is Caldera Lake<LINE>
+This is Caldera Lake.<LINE>
 Danger! No swimming.<WAIT>
 
 After you've defeated an area's boss,<LINE>
-and if you own their CoroCoro Comic<WAIT>
+and if you own their CoroCoro Comic,<WAIT>
 
 You can play the Boss Battle minigame<LINE>
 at the Lava City Game Center!<END>
@@ -1185,8 +1185,8 @@ enter without the Mayor's permission!<END>
 //POINTER #79 @ $1C77A0 - STRING #79 @ $1C6D2B
 
 #WRITE(GBA,$1C77A0)
-Ahead is the Volcano Area. You can't
-enter without Mayor's permission!<WAIT>
+Ahead is the Volcano Area. You can't<LINE>
+enter without the Mayor's permission!<WAIT>
 
 ...Except the Lava City Mayor ran away<LINE>
 and ditched us, didn't he?<END>
@@ -1269,7 +1269,7 @@ Planet Nonbiri of the Past!<WAIT>
 
 //Most likely, their goal is to find the<LINE>
 //Beam Cannon's control crystal.<WAIT>
-Most likely their goal is to find the<LINE>
+Most likely, their goal is to find the<LINE>
 Beam Cannon's control crystal.<WAIT>
 
 //It looks like the original prototype of<LINE>
@@ -1277,7 +1277,7 @@ Beam Cannon's control crystal.<WAIT>
 
 //I guess that those Bandits didn't see<LINE>
 //it and left it behind.<WAIT>
-Luckily those Bandits left behind the<LINE>
+Luckily, those Bandits left behind the<LINE>
 original prototype.<WAIT>
 
 Use the prototype to chase after<LINE>
@@ -1525,7 +1525,7 @@ the flames in Lava City!<END>
 #WRITE(GBA,$1C77F4)
 //At Caldera Lake to the North there is<LINE>
 //an item known as the Caldera Drop.<WAIT>
-At Caldera Lake to the North there's<LINE>
+At Caldera Lake to the north, there's<LINE>
 an item known as the Caldera Drop.<WAIT>
 
 //It's a mysterious type of water that<LINE>
@@ -1538,16 +1538,16 @@ can be used to create items!<END>
 
 #WRITE(GBA,$1C77F8)
 At Dr. Chrono's laboratory that is<LINE>
-a little bit to the North of here<WAIT>
+a little bit to the north of here,<WAIT>
 
-a few days ago some guys who call<LINE>
+a few days ago, some guys who call<LINE>
 themselves the Hige Hige Bandits<WAIT>
 
-showed up an took over the place!<LINE>
+showed up and took over the place!<LINE>
 They even captured Dr. Chrono.<WAIT>
 
 Which reminds me. When those bandits<LINE>
-attacked I saw a Karabon escape<WAIT>
+attacked, I saw a Karabon escape<WAIT>
 
 in the direction of the city. I wonder<LINE>
 if it got away safely...<END>

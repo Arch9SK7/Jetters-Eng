@@ -76,9 +76,17 @@ FontBattle:
 .org 0x0825F754
 .word 0x08710000
 
-; Secondary 4bpp Layer
-.org 0x08245144
+; Secondary 4bpp Layer (title screen copyright line + version number)
+; The tiles were moved to free space: with the version number added they no
+; longer fit in the original slot at 0x08245144 (only 0x110 bytes before the map).
+.org 0x087C8000
+TitleTextGfx:
 .import "build\245144_t.bin"
+.if org() > 0x087C9000
+  .error "title text tiles are bigger than their 4 KB slot"
+.endif
+.org 0x0825FB78
+.word TitleTextGfx
 .org 0x08245254
 .import "build\245144_m.bin"
 
