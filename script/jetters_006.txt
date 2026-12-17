@@ -172,7 +172,7 @@ She is being held captive inside the<LINE>
 Television Station.<WAIT>
 
 That's the biggest building in the<LINE>
-East side of the city.<WAIT>
+east side of the city.<WAIT>
 
 I will open up the underground path<LINE>
 leading to Caldera Lake for you.<WAIT>
@@ -180,7 +180,7 @@ leading to Caldera Lake for you.<WAIT>
 You will need the power of the Aqua<LINE>
 Bomb to put out the fires in this city.<WAIT>
 
-Please, hurry to the East side of<LINE>
+Please, hurry to the east side of<LINE>
 Lava City!<END>
 
 //I'm the one who has to open the door?<LINE>
@@ -229,10 +229,10 @@ here's my autograph!<WAIT>
 //hopefully you will find a use for it.<WAIT>
 
 //You have my deepest gratitude.<WAIT>
-One for Doora, my biggest fan.<LINE>
+One for Dora, my biggest fan.<LINE>
 And one for Mr. Bomberman.<WAIT>
 
-Bomberman obtains<LINE>
+Bomberman obtained<LINE>
 <SFX><$0C>Akane's Autograph!<WAIT>
 
 Just so you know,<LINE>
@@ -261,7 +261,7 @@ Dr. Chrono with his inventions.<WAIT>
 
 //Dr. Chrono is my friend, and it's<LINE>
 //inexcusable what the Hige Hige<WAIT>
-He's a good friend and I can't forgive<LINE>
+He's a good friend, and I can't forgive<LINE>
 what the Bandits have done!<WAIT>
 
 //Bandits have done with him.<LINE>
@@ -288,7 +288,7 @@ I have the switch for the gate! *boop*<END>
 
 #WRITE(GBA,$1C7698)
 //Chrono Laboratory is located at the<LINE>
-//NorthWest corner of the Volcano Area.<WAIT>
+//Northwest corner of the Volcano Area.<WAIT>
 The Lab is located in the northwest<LINE>
 corner of the Volcano Area.<WAIT>
 
@@ -373,7 +373,7 @@ are targeting him...<END>
 
 #WRITE(GBA,$1C76B0)
 <JUMP_FLAG_SET><$02><$62><$06><$14>
-//In the East side of Lava City, an idol<LINE>
+//In the east side of Lava City, an idol<LINE>
 //named Akane was<WAIT>
 
 //attending the Mayor for a Day<LINE>
@@ -449,7 +449,7 @@ Bomberman obtained the<LINE>
 Card Key!<WAIT>
 
 //To reach Lava City, leave this building<LINE>
-//and follow the road directly East.<WAIT>
+//and follow the road directly east.<WAIT>
 Leave this building and follow the<LINE>
 road east to reach Lava City.<WAIT>
 
@@ -543,9 +543,9 @@ volcano. Be careful outside the city!<END>
 Ah! You're the leader of the Jetters!<LINE>
 Welcome to Ember City!<WAIT>
 
-//Just to the East of here is the much<LINE>
+//Just to the east of here is the much<LINE>
 //larger Lava City.<WAIT>
-East of here is the much larger<LINE>
+east of here is the much larger<LINE>
 Lava City.<WAIT>
 
 //However, it seems like right now<LINE>
@@ -560,7 +560,7 @@ going on there right now...<END>
 Ah! You're the leader of the Jetters!<LINE>
 Welcome to Ember City!<WAIT>
 
-East of here is the much larger<LINE>
+east of here is the much larger<LINE>
 Lava City.<END>
 //I'm a big fan! **Blush**<LINE>
 //(He's even hotter IRL!)<END>
@@ -598,7 +598,7 @@ monsters still roam the city...<END>
 //POINTER #34 @ $1C76EC - STRING #34 @ $1C6120
 
 #WRITE(GBA,$1C76EC)
-//Just recently, Lava City to the East<LINE>
+//Just recently, Lava City to the east<LINE>
 //was occupied by the Hige Hige Bandits!<WAIT>
 Lava City to the east is occupied<LINE>
 by the Hige Hige Bandits!<WAIT>
@@ -663,7 +663,7 @@ heard some Game Data are quite rare.<END>
 //POINTER #40 @ $1C7704 - STRING #40 @ $1C6282
 
 #WRITE(GBA,$1C7704)
-//This is where the East and West sides<LINE>
+//This is where the east and west sides<LINE>
 //of Lava City are separated.<WAIT>
 
 //The building to the right of here<LINE>
@@ -747,7 +747,7 @@ very quickly.<END>
 //POINTER #45 @ $1C7718 - STRING #45 @ $1C6436
 
 #WRITE(GBA,$1C7718)
-The biggest building in the city's East<LINE>
+The biggest building in the city's east<LINE>
 side is the TV station.<END>
 
 
@@ -793,7 +793,7 @@ those bandits appear to be safe!<END>
 //POINTER #50 @ $1C772C - STRING #50 @ $1C6573
 
 #WRITE(GBA,$1C772C)
-//This is Lava City's West side.<WAIT>
+//This is Lava City's west side.<WAIT>
 This is the west side of Lava City.<WAIT>
 
 //The underground passage to the North<LINE>
@@ -823,11 +823,11 @@ Don't overdo it now.<END>
 //POINTER #52 @ $1C7734 - STRING #52 @ $1C6611
 
 #WRITE(GBA,$1C7734)
-//A passage in the West side of the city<LINE>
+//A passage in the west side of the city<LINE>
 //will take you to Caldera Lake.<WAIT>
 
 //You can get to the Volcano Area<LINE>
-//through a passage in the East side.<END>
+//through a passage in the east side.<END>
 
 Going west will take you to<LINE>
 Caldera Lake.<WAIT>
@@ -850,7 +850,7 @@ the Volcano Area.<END>
 My daily route to Dr. Chrono's Lab<LINE>
 is so scenic. All that basalt...<WAIT>
 
-The lave here always flows in a<LINE>
+The lava here always flows in a<LINE>
 set pattern. Probably.<WAIT>
 
 I love that skin-searing heat!<END>
@@ -896,25 +896,15 @@ rid of the Hige Hige Bandits.<END>
 #WRITE(GBA,$1C7748)
 Why are you here at a time like this?<LINE>
 You must have a lot of free time...<WAIT>
-//Why'd you blow up the entrance!?<LINE>
-//I spent countless hours piling u-!<WAIT>
 
 ...Ah! You're one of the Jetters, aren't<LINE>
 you? Doctor Chrono's laboratory is<WAIT>
-//Ah! You're one of the Jetters, aintcha?<LINE>
-//The Doc's Lab's northwest.<WAIT>
 
-located in the NorthWest portion of<LINE>
+located in the northwest portion of<LINE>
 this Volcano Area.<WAIT>
 
 There are many monsters here that<LINE>
-can't be hurt by fire, so watch out!<WAIT>
-//Not sure why people upgrade their<LINE>
-//iXtinguishers... It's all the same...<WAIT>
-
-//Supposedly, the latest model can kill<LINE>
-//those lizards 0.1 seconds faster...<END>
-
+can't be hurt by fire, so watch out!<END>
 
 //POINTER #58 @ $1C774C - STRING #58 @ $1C6830
 
@@ -922,16 +912,10 @@ can't be hurt by fire, so watch out!<WAIT>
 Only the Mayor can open the passage<LINE>
 leading to the Northern Volcano Area.<WAIT>
 
-//Right now the Idol Akane is the acting<LINE>
-//Mayor for a Day, so she should<WAIT>
+Right now the idol Akane is the acting<LINE>
+Mayor for a Day, so she should<WAIT>
 
-//be able to open it up for you.<END>
-
-Due to "Mayor For A Day", the<LINE>
-Idol Akane is now acting Mayor.<WAIT>
-
-She's the only one who can open it.<LINE>
-Per the Lava City Constitution...<END>
+be able to open it up for you.<END>
 
 
 //POINTER #59 @ $1C7750 - STRING #59 @ $1C6893
@@ -1016,7 +1000,7 @@ to be more like that myself!<END>
 
 #WRITE(GBA,$1C7768)
 Became friends with the<LINE>
-<SFX_LOAD><$00><SFX><$5C>Karabon Doora!<WAIT>
+<SFX_LOAD><$00><SFX><$5C>Karabon Dora!<WAIT>
 
 //My ability is the Hasty Bomb. It will<LINE>
 //cause your bombs to detonate faster.<WAIT>
@@ -1083,7 +1067,7 @@ for help...<WAIT>
 Unfortunately, they caught and<LINE>
 trapped me inside this cage.<WAIT>
 
-I saw the Idol Akane being brought<LINE>
+I saw the idol Akane being brought<LINE>
 upstairs...<WAIT>
 
 We should go and save her as quickly<LINE>
@@ -1152,12 +1136,12 @@ Danger! No swimming!<END>
 
 #WRITE(GBA,$1C7790)
 This is Caldera Lake.<LINE>
-Danger! No swimming.<WAIT>
+Danger! No swimming!<WAIT>
 
 After you've defeated an area's boss,<LINE>
-and if you own their CoroCoro Comic,<WAIT>
+and if you own its CoroCoro Comic,<WAIT>
 
-You can play the Boss Battle minigame<LINE>
+you can play the Boss Battle minigame<LINE>
 at the Lava City Game Center!<END>
 
 
@@ -1178,7 +1162,7 @@ Bomberman built a Signpost!<END>
 
 #WRITE(GBA,$1C779C)
 <JUMP_FLAG_SET><$01><$2F><$06><$4F>
-Ahead is the Volcano Area. You cannot<LINE>
+Ahead is the Volcano Area. You can't<LINE>
 enter without the Mayor's permission!<END>
 
 
@@ -1197,14 +1181,14 @@ and ditched us, didn't he?<END>
 #WRITE(GBA,$1C77A4)
 <JUMP_FLAG_SET><$01><$2F><$06><$51>
 Ahead is Flame Pillar Road. Watch<LINE>
-out for the raising pillars of fire!<END>
+out for the rising pillars of fire!<END>
 
 
 //POINTER #81 @ $1C77A8 - STRING #81 @ $1C6D90
 
 #WRITE(GBA,$1C77A8)
 Ahead is Flame Pillar Road. Watch<LINE>
-out for the raising pillars of fire!<WAIT>
+out for the rising pillars of fire!<WAIT>
 
 By the way, who would you say your<LINE>
 favorite Karabon is?<WAIT>
@@ -1302,9 +1286,9 @@ Higeeeeeeeeeeeeeeeeee!<END>
 //POINTER #88 @ $1C77C4 - STRING #88 @ $1C6F8E
 
 #WRITE(GBA,$1C77C4)
-//Hey, Pteradon!<LINE>
+//Hey, Petra!<LINE>
 //Are you alright?<LINE>
-Hey, Pteradon! You alright bruh?<WAIT>
+Hey, Petra! You alright bruh?<WAIT>
 
 Ah, Dora! Thanks, you saved me!~<LINE>
 I really didn't know what to do...<WAIT>
@@ -1340,9 +1324,9 @@ I'll help you out too!<END>
 
 #WRITE(GBA,$1C77C8)
 //Became friends with the Karabon<LINE>
-//<SFX_LOAD><$00><SFX><$5C>Pteradon!<WAIT>
+//<SFX_LOAD><$00><SFX><$5C>Petra!<WAIT>
 Bomberman became friends with<LINE>
-Karabon <SFX_LOAD><$00><SFX><$5C>Pteradon!<WAIT>
+Karabon <SFX_LOAD><$00><SFX><$5C>Petra!<WAIT>
 
 //My ability is the Lazy Bomb. With it,<LINE>
 //bombs with take longer to detonate.<WAIT>

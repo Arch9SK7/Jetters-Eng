@@ -1,29 +1,8 @@
-
-*.gba
-*.sav
-*.ss0
-*.ss1
-*.ss2
-*.ss3
-*.ss4
-*.ss5
-*.ss6
-*.ss7
-*.ss8
-*.ss9
-
-*.ips
-*.bps
-
-/build/*
 /dump_script/jetters_*.txt
 !/dump_script/jetters_commands.txt
-/extract/*
-jettersENGPATCH.ups
 
 /sprites/preview/
 /sprites/frames/*.bak
 /tools/__pycache__/
 /sprites/editor_settings.json
 /back up assets
-jetters_eng.zip

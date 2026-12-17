@@ -35,7 +35,7 @@ but I don't mind him.<END>
 If the wind was blowing, the turbine<LINE>
 would turn and you could get across.<WAIT>
 
-But without wind you're out of luck.<LINE>
+But without wind, you're out of luck.<LINE>
 If only bombs could generate wind...<END>
 
 
@@ -61,11 +61,11 @@ sing posts or something like that.<END>
 //POINTER #4 @ $1CA208 - STRING #4 @ $1C791A
 
 #WRITE(GBA,$1CA208)
-Head north past the cliff and you'll<LINE>
+Head north past the cliff, and you'll<LINE>
 find where old man Ibushi lives.<WAIT>
 
-He's rather strange. His hobby is<LINE>
-building these things called sign posts.<WAIT>
+He has a rather weird hobby of building<LINE>
+these things called signposts.<WAIT>
 
 He writes words on wooden boards<LINE>
 and then stands them up in the ground.<WAIT>
@@ -156,7 +156,7 @@ Welcome!<LINE>
 Feel free to look at my wares.<WAIT>
 
 We just got the latest volume of<LINE>
-CoroCoro Comic in!<END>
+CoroCoro Comic!<END>
 
 
 //POINTER #13 @ $1CA22C - STRING #13 @ $1C7BCA
@@ -214,7 +214,7 @@ determines how far you'll fly.<END>
 If you want to go to Foress Town,<LINE>
 go north from the Sun Temple.<WAIT>
 
-If you go past the cliffs to the east,<LINE>
+If you go past the cliffs to the west,<LINE>
 you'll find Ibushi's...<WAIT>
 
 Sing post?<LINE>
@@ -230,7 +230,7 @@ Well anyway, you'll see.<END>
 If you want to go to Foress Town,<LINE>
 go north from the Sun Temple.<WAIT>
 
-If you go past the cliffs to the east,<LINE>
+If you go past the cliffs to the west,<LINE>
 you'll come across Ibushi's...<WAIT>
 
 Sing post...?<LINE>
@@ -559,7 +559,7 @@ Bomberman built a Signpost!<END>
 //POINTER #50 @ $1CA2C0 - STRING #50 @ $1C8632
 
 #WRITE(GBA,$1CA2C0)
-<JUMP_FLAG_SET><$01><$2F><$07><$33>The ice in the cave belongs to<LINE>
+<JUMP_FLAG_SET><$01><$2F><$07><$33>The ice in this cave belongs to<LINE>
 everyone. Don't take too much of it!<END>
 
 
@@ -614,7 +614,7 @@ can't get to the Sun Temple.<END>
 
 #WRITE(GBA,$1CA2DC)
 If the Sun Wing isn't activated, you<LINE>
-usually can't get to the Sun Temple.<WAIT>
+can't get to the Sun Temple.<WAIT>
 
 Before you arrived, those Hige<LINE>
 Hige Bandit guys got into the<WAIT>
@@ -634,7 +634,7 @@ That was really sneaky!<END>
 //POINTER #59 @ $1CA2E4 - STRING #59 @ $1C87DD
 
 #WRITE(GBA,$1CA2E4)
-Ahead is Foress Town.<WAIT>
+This cave leads to Foress Town.<WAIT>
 
 Treasure chests in dungeons that<LINE>
 contain medicine and antidote...<WAIT>
@@ -653,7 +653,7 @@ dangerous, so you should stay away!<END>
 //POINTER #61 @ $1CA2EC - STRING #61 @ $1C8859
 
 #WRITE(GBA,$1CA2EC)
-The northern cliffs are ahead. They're<LINE>
+The Northern Cliffs are ahead. They're<LINE>
 dangerous, so you should stay away!<WAIT>
 
 By the way... That man at synthesis<LINE>
@@ -867,7 +867,7 @@ That's why I'm counting on you.<END>
 Hey! That coin you have!<LINE>
 That's not yours to take!<WAIT>
 
-Now go put it back where you found it!<END>
+Now, go put it back where you found it!<END>
 
 
 //POINTER #74 @ $1CA320 - STRING #74 @ $1C8EF1
@@ -1108,8 +1108,8 @@ in battling against enemies.<WAIT>
 The goal is to clear all 5 floors and<LINE>
 make it to the end.<WAIT>
 
-If you place bombs carelessly and<LINE>
-blow up items, it will hurt your score.<WAIT>
+If you place bombs carelessly and blow<LINE>
+up items, it will hurt your score.<WAIT>
 
 Defeating multiple enemies at once is<LINE>
 the key to victory!<WAIT>
@@ -1204,7 +1204,7 @@ movements will help you greatly.<END>
 That really was a wonderful display<LINE>
 of skill. To think you've come so far...<WAIT>
 
-Continue working at it and you can<LINE>
+Continue working at it, and you can<LINE>
 reach even greater heights!<END>
 
 
@@ -1282,7 +1282,7 @@ of the Sun Temple.<END>
 <JUMP_FLAG_SET><$00><$C4><$07><$8D>
 <NAME_CARD_RAW><$05>Mujoe
 You really are annoying! To think you<LINE>
-would follow me all of the way here...<WAIT>
+would follow me all the way here...<WAIT>
 
 But with the power of my cannon, I'll<LINE>
 make sure you don't escape that room!<WAIT>
@@ -1392,7 +1392,7 @@ has been activated!<END>
 //POINTER #125 @ $1CA3EC - STRING #125 @ $1C9BAC
 
 #WRITE(GBA,$1CA3EC)
-Northern Mountain warp point<LINE>
+Northern Cliff warp point<LINE>
 has been activated!<END>
 
 

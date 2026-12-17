@@ -175,7 +175,7 @@ copy of a Bomberman's data...<NEXT>
 #WRITE(GBA,$1BDAE0)
 //いよいよ　さいきょうの　せんし<LINE>
 //マックスが　たんじょうする‥‥<NEXT>
-With this I can at last create Max, the<LINE>
+With this, I can at last create Max, the<LINE>
 world's strongest warrior...<NEXT>
 
 //POINTER #21 @ $1BDAE4 - STRING #21 @ $1BDA72

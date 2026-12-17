@@ -175,7 +175,7 @@ Hehehe...<END>
 //POINTER #13 @ $1C1B70 - STRING #13 @ $1BE3B9
 
 #WRITE(GBA,$1C1B70)
-The only bridge going east is closed<LINE>
+The only bridge going east is closed,<LINE>
 because it collapsed...<WAIT>
 I wonder, just what was the cause<LINE>
 of that sudden earthquake...<END>
@@ -292,7 +292,7 @@ and fix the bridge.<WAIT>
 I don't need this <NAME><$2B><LINE>
 anymore, so you can have it.<WAIT>
 
-Bomberman receives the<LINE>
+Bomberman received the<LINE>
 <NAME><$2B>!<SFX><$0C><CLEAR_FLAG><$01><$20><SET_FLAG><$01><$21><WAIT>
 
 Now that it's in your possession, I<LINE>
@@ -330,7 +330,7 @@ Heard Dr. Midori excavated an<LINE>
 ancient artifact from this mountain.<WAIT>
 So we decided to conduct a search of<LINE>
 our own. However, suddenly<WAIT>
-the ground began to shake and<LINE>
+the ground began to shake, and<LINE>
 the walls of the cavern caved in!<WAIT>
 But now we're free! Thank you very<LINE>
 much for helping us out!<END>
@@ -351,7 +351,7 @@ Hello Bomberman. I have a favor to<LINE>
 ask of you...<WAIT>
 If you could, please search for my son.<LINE>
 He has to be somewhere in the forest.<WAIT>
-I was with him when suddenly a huge<LINE>
+I was with him when suddenly, a huge<LINE>
 spaceship appeared<WAIT>
 and brought destruction to part of the<LINE>
 forest, causing trees to fall over...<WAIT>
@@ -363,7 +363,7 @@ sight of him.<END>
 
 #WRITE(GBA,$1C1BB4)
 <NAME_CARD_RAW><$06>Huntar
-Even after searching the forest<LINE>
+Even after searching the forest,<LINE>
 we weren't able to find the child...<WAIT>
 Perhaps there's a chance that he's<LINE>
 near the spaceship.<WAIT>
@@ -446,7 +446,7 @@ bridge fixed?<END>
 
 #WRITE(GBA,$1C1BD4)
 The bridge has been repaired!<LINE>
-That means that once again<WAIT>
+That means that once again,<WAIT>
 it's possible to travel to East Aqua<LINE>
 and towards Foress Town!<WAIT>
 It's been a while since I've shopped in<LINE>
@@ -541,7 +541,7 @@ And from what I've heard, they've<LINE>
 even developed some new weapons.<WAIT>
 Perhaps they are currently testing<LINE>
 out their newfound power<WAIT>
-and collecting data in case they<LINE>
+and collecting data, in case they<LINE>
 encounter any strong opposition...<END>
 
 //POINTER #46 @ $1C1BF4 - STRING #46 @ $1BF013
@@ -567,7 +567,7 @@ of food are more common than others.<WAIT>
 Some fruits are better than others, so<LINE>
 you should find out which are best.<WAIT>
 If you give a melon to your Karabon,<LINE>
-they should power up fairly quickly!<END>
+it should power up fairly quickly!<END>
 
 
 //POINTER #48 @ $1C1BFC - STRING #48 @ $1BF133
@@ -645,7 +645,7 @@ Bomberman became friends with<LINE>
 Karabon Kai-Man!
 <SFX_LOAD><$00><SFX><$5C><WAIT>
 
-My ability is called Shield, it can<LINE>
+My ability is called Shield. It can<LINE>
 protect you from frontward attacks.<WAIT>
 
 Set me to the B Button?<LINE>
@@ -684,7 +684,7 @@ in East Aqua as a synthesis ingredient.<END>
 Do you know the quick technique?<LINE>
 If you press the Start Button, you<WAIT>
 can press the R Button to change bombs<LINE>
-and the L button the change Karabons!<END>
+and the L button to change Karabons!<END>
 
 
 //POINTER #58 @ $1C1C24 - STRING #58 @ $1BF566
@@ -787,7 +787,7 @@ Thank you, Jetters!<END>
 <JUMP_FLAG_SET><$01><$0A><$04><$CB>
 I forgot my Radar in a lookout post<LINE>
 that is in the mountains west of here.<WAIT>
-But now it looks like some strange<LINE>
+But now, it looks like some strange<LINE>
 guys have taken over the place.<WAIT>
 I guess I'm out of luck...<END>
 
@@ -854,11 +854,11 @@ As expected, you're a hard worker, hm?<END>
 #WRITE(GBA,$1C1C60)
 <NAME_CARD_RAW><$04>Elif
 Waaaaaah, I'm so lonely and scared.<LINE>
-Where are you Mother...<WAIT>
+Where are you, Mother...<WAIT>
 I'm really hungry too... Huh? You came<LINE>
 here to rescue me?<WAIT>
 And you can take me back to my<LINE>
-mother? Waaaaaaaah Mother...<END>
+mother? Waaaaaaaah, Mother...<END>
 
 
 //POINTER #74 @ $1C1C64 - STRING #74 @ $1BFABC
@@ -873,11 +873,11 @@ There there. It's alright. Mother is<LINE>
 here now.<WAIT>
 
 <NAME_CARD_RAW><$04>Elif
-Waaaaaaaah Mother...<LINE>
+Waaaaaaaah, Mother...<LINE>
 I'm soooo hungry...<WAIT>
 
 <NAME_CARD_RAW><$06>Elifan
-You're a grown boy Elif, you need to<LINE>
+You're a grown boy, Elif. You need to<LINE>
 stop crying. Now, what do you say?<WAIT>
 
 <ANIMATE><$04>
@@ -1074,9 +1074,9 @@ Things were proceeding well without<LINE>
 any trouble until several weeks ago...<WAIT>
 We discovered the Beam Cannon that<LINE>
 had once brought destruction to<WAIT>
-the ancient civilization. Then suddenly<WAIT>
-those bandits stole what we had found!<LINE>
-It keeps me up at night, thinking<WAIT>
+the ancient civilization. Then, those<LINE>
+bandits stole what we had found!<WAIT>
+It keeps me up at night, thinking<LINE>
 about what they might do with it...<END>
 
 
@@ -1101,7 +1101,7 @@ They must be holding Dr. Midori and<LINE>
 her assistant Shirou as hostages!<WAIT>
 Everyone else seems to have been<LINE>
 driven out from the excavation site.<WAIT>
-Hopefully once the cannon is excavated,<LINE>
+Hopefully, once the cannon is quarried,<LINE>
 they'll safely return those two...<WAIT>
 But with the Hige Hige Bandits, you<LINE>
 just never know what might happen.<WAIT>
@@ -1169,7 +1169,7 @@ Those bandits are likely going to try<LINE>
 to test it out somewhere...<WAIT>
 You must do everything you can to<LINE>
 stop them before it's too late!<WAIT>
-It would have better if we had never<LINE>
+It would have been better if we hadn't<LINE>
 discovered that thing...<END>
 
 
@@ -1479,7 +1479,7 @@ slot machine challenge!<END>
 #WRITE(GBA,$1C1D48)
 Dr. Midori has been taken to the<LINE>
 deepest part of this dungeon.<WAIT>
-Along the way you will find a door<LINE>
+Along the way, you will find a door<LINE>
 with slot machines on each side.<WAIT>
 Set each slot to a circle to proceed!<WAIT>
 From this computer, I can lower the<LINE>
@@ -1578,7 +1578,7 @@ We just needed a bit more time...<WAIT>
 Why is it that I, Mujoe, must always<LINE>
 be bothered by the likes of you?<WAIT>
 It's been a bit since we last met, hm?<LINE>
-Come forth Drill Mole, take him out!<END>
+Come forth! Take him out!<END>
 
 
 //POINTER #144 @ $1C1D7C - STRING #144 @ $1C0E79
@@ -1637,7 +1637,7 @@ Welcome to Foress Town!<END>
 
 #WRITE(GBA,$1C1D98)
 <JUMP_FLAG_SET><$01><$2F><$04><$B6>
-West: Archaeological Excavation Site<LINE>
+West: Excavation Site<LINE>
 South: Morimori Forest<END>
 
 
@@ -1706,14 +1706,14 @@ You can not synthesize that.<PAUSE>
 #WRITE(GBA,$1C1DBC)
 Ah, we've arrived at last! Quickly,<LINE>
 we must begin investigating! myu~<WAIT>
-But first let me explain my special<LINE>
+But first, let me explain my special<LINE>
 ability. It's called Teleport. myu~<WAIT>
 You can use it to travel to any warp<LINE>
 point you have discovered. myu~<WAIT>
 And using it in a dungeon will return<LINE>
 you to the entrance! myu~<WAIT>
-I will be set to the B Button, so to use<LINE>
-my ability just give it a press! myu~
+I'll be set to the B Button, so to use<LINE>
+my ability, just give it a press! myu~
 <EQUIP_KARABON><$01><END>
 
 
@@ -1850,16 +1850,16 @@ in the corner of the lookout post?<END>
 //POINTER #176 @ $1C1DFC - STRING #176 @ $1C1399
 
 #WRITE(GBA,$1C1DFC)
-Ahead is the Aqua Forest. Watch out<LINE>
-for the regenerating mushrooms!<WAIT>
+Beyond this point is Aqua Forest.<LINE>
+Beware of regenerating mushrooms!<WAIT>
 Did you find all of the items there?<END>
 
 
 //POINTER #177 @ $1C1E00 - STRING #177 @ $1C13C9
 
 #WRITE(GBA,$1C1E00)
-This is West Aqua. Head to the east<LINE>
-and you will reach East Aqua.<WAIT>
+You are currently in West Aqua.<LINE>
+Head east to reach East Aqua.<WAIT>
 Hey Bomberman, it's been a while! Did<LINE>
 you already defeat all of the bad guys?<END>
 
@@ -1867,8 +1867,8 @@ you already defeat all of the bad guys?<END>
 //POINTER #178 @ $1C1E04 - STRING #178 @ $1C1409
 
 #WRITE(GBA,$1C1E04)
-Ahead is the Northern Cliffs. To the<LINE>
-west is the Ice Cave.<WAIT>
+This is the Northern Cliff.<LINE>
+Go west to reach the Ice Cave.<WAIT>
 If you want to raise your Karabons<LINE>
 fast, you should battle in a dungeon.<END>
 
@@ -1876,8 +1876,8 @@ fast, you should battle in a dungeon.<END>
 //POINTER #179 @ $1C1E08 - STRING #179 @ $1C144B
 
 #WRITE(GBA,$1C1E08)
-To pass through the gate, speak with<LINE>
-the gatekeeper.<WAIT>
+To pass through the gate, please speak<LINE>
+with the gatekeeper.<WAIT>
 Isn't the key so pretty that you could<LINE>
 just gaze at it forever?<END>
 
@@ -1886,14 +1886,14 @@ just gaze at it forever?<END>
 
 #WRITE(GBA,$1C1E0C)
 -Excavation Site Entrance-<WAIT>
-As Elifan grows stronger it can push<LINE>
+As Elifan grows stronger, it can push<LINE>
 blocks faster.<END>
 
 
 //POINTER #181 @ $1C1E10 - STRING #181 @ $1C14B6
 
 #WRITE(GBA,$1C1E10)
-This is Foress Town.<WAIT>
+Welcome to Foress Town!<WAIT>
 What are those guys who aren't a<LINE>
 part of the Jetters doing here?<END>
 
@@ -2140,7 +2140,7 @@ from enemies is greatly decreased.<END>
 //POINTER #208 @ $1C1E7C - STRING #208 @ $1C1A83
 
 #WRITE(GBA,$1C1E7C)
-Bomberman's max life increases by 1!<SFX><$5C><END>
+Bomberman's max life increased by 1!<SFX><$5C><END>
 
 
 //POINTER #209 @ $1C1E80 - STRING #209 @ $1C1A9B
@@ -2155,20 +2155,20 @@ placed on top of them to activate.<END>
 //POINTER #210 @ $1C1E84 - STRING #210 @ $1C1AED
 
 #WRITE(GBA,$1C1E84)
-Bomberman obtains a<LINE>
+Bomberman obtained a<LINE>
 <SFX_EQUIPMENT><$5C>Bomb Up!<END>
 
 
 //POINTER #211 @ $1C1E88 - STRING #211 @ $1C1B06
 
 #WRITE(GBA,$1C1E88)
-Bomberman obtains a<LINE>
+Bomberman obtained a<LINE>
 <SFX_EQUIPMENT><$5C>Fire Up!<END>
 
 
 //POINTER #212 @ $1C1E8C - STRING #212 @ $1C1B22
 
 #WRITE(GBA,$1C1E8C)
-Bomberman obtains a<LINE>
+Bomberman obtained a<LINE>
 <SFX_EQUIPMENT><$5C>Big Heart!<END>
 

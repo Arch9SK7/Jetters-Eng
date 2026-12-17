@@ -53,14 +53,14 @@ The fuller the gauge is when you<LINE>
 press A, the faster you'll dash!<WAIT>
 
 <HALF>
-Well then. On your mark... Get Set...<END>
+Well then. On your mark... Get set...<END>
 
 
 //POINTER #3 @ $1C51B4 - STRING #3 @ $1C1F52
 
 #WRITE(GBA,$1C51B4)
 <HALF>
-Well then. On your mark... Get Set...<END>
+Well then. On your mark... Get set...<END>
 
 
 //POINTER #4 @ $1C51B8 - STRING #4 @ $1C1F60
@@ -380,7 +380,7 @@ method really works. There you go!<END>
 <JUMP_FLAG_SET><$02><$1E><$05><$1E>
 Hm? You want a Miracle Cure?<WAIT>
 
-Well, in order to make that I'm going<LINE>
+Well, in order to make that, I'm going<LINE>
 to need some fresh water.<WAIT>
 
 Right now, the well is dry, so it's<LINE>
@@ -710,7 +710,7 @@ Welcome to Sando Village!<END>
 //POINTER #56 @ $1C5288 - STRING #56 @ $1C2F20
 
 #WRITE(GBA,$1C5288)
-Sando Village<WAIT>
+Welcome to Sando Village!<WAIT>
 
 Wow, it really is hot today.<LINE>
 It sure would be nice if it rained...<END>
@@ -1043,7 +1043,7 @@ A new record! Congratulations!<LINE>
 The prize for that is 50 Gold.<WAIT>
 
 <HALF>
-Bomberman receives 50 Gold!<SFX><$0C><ADD_GOLD><$32><WAIT>
+Bomberman received 50 Gold!<SFX><$0C><ADD_GOLD><$32><WAIT>
 
 Give it another shot and aim for<LINE>
 an even better score!<END>
@@ -1081,7 +1081,7 @@ I can't do anything... Ugh...<END>
 Ah, you're one of the Jetters!<LINE>
 Please, help my grandfather...<WAIT>
 
-He's really sick, although thankfully<LINE>
+He's really sick, although thankfully,<LINE>
 it doesn't seem life threatening...<WAIT>
 
 The medicine man in Sando Village<LINE>
@@ -1097,7 +1097,7 @@ To help cover the cost of the<LINE>
 medicine, please take this.<WAIT>
 
 <HALF>
-Bomberman receives 100 Gold!
+Bomberman received 100 Gold!
 <SFX><$0C><ADD_GOLD><$64><WAIT>
 
 I'm sorry for troubling you.<END>
@@ -1139,7 +1139,7 @@ to get better. Thank you!<WAIT>
 You can have the empty medicine<LINE>
 bottle. You may find a use for it.<WAIT>
 
-Bomberman receives the<LINE>
+Bomberman received the<LINE>
 <SFX><$0C><SET_FLAG><$01><$25>
 Empty Bottle!<WAIT>
 
@@ -1153,7 +1153,7 @@ door to the desert for you.<END>
 //POINTER #93 @ $1C531C - STRING #93 @ $1C3994
 
 #WRITE(GBA,$1C531C)
-Lately there have been some strange<LINE>
+Lately, there have been some strange<LINE>
 guys hanging around the desert.<WAIT>
 
 Be careful out there!<END>
@@ -1254,7 +1254,7 @@ My ability is Transparency!<WAIT>
 When you press the B Button, you will<LINE>
 disappear for a short time.<WAIT>
 
-However, you won't become invincible<LINE>
+However, you won't become invincible,<LINE>
 so you will still take damage.<WAIT>
 
 Set me as the active Karabon?<LINE>
@@ -1294,7 +1294,7 @@ Come forth, Net Spider!<END>
 //POINTER #104 @ $1C5348 - STRING #104 @ $1C3D0E
 
 #WRITE(GBA,$1C5348)
-And now to continue preparing the<LINE>
+And now, to continue preparing the<LINE>
 Beam Cannon!<END>
 
 
@@ -1672,7 +1672,7 @@ the beginning and think carefully.
 //POINTER #141 @ $1C53DC - STRING #141 @ $1C4419
 
 #WRITE(GBA,$1C53DC)
-You're not getting tired are you?<LINE>
+You're not getting tired, are you?<LINE>
 You must be getting tired by now!<WAIT>
 
 Because if you're talking to me, it<LINE>
@@ -2080,8 +2080,8 @@ down from me.<END>
 //POINTER #183 @ $1C5484 - STRING #183 @ $1C4CE6
 
 #WRITE(GBA,$1C5484)
-Next up is the one that is 3rd<LINE>
-from the right in the very bottom row.<WAIT>
+Next up is the one that is 3rd from<LINE>
+the right in the very bottom row.<WAIT>
 
 By the way! Of the three signposts<LINE>
 with ribbons, which one do you like?<WAIT>
@@ -2124,7 +2124,7 @@ humor! I couldn't resist.<WAIT>
 What you should actually do is go<LINE>
 4 left and 2 down!<WAIT>
 
-This time I'm telling the truth.<LINE>
+This time, I'm telling the truth.<LINE>
 I swear!<END>
 
 
