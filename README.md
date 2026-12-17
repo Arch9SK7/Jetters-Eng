@@ -85,6 +85,7 @@ Once again BIG Thanks to Everyone for their work here or this wouldn't have even
 * DiscoGentleman - Translation
 * Rai - Initial script translation.
 * Arch9SK7 - Translation and editing
+* hmsong01 - Translation punctuation & bug testing
 
 ### Hacking
 * Normmatt
