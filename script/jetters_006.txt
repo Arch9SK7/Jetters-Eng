@@ -1286,9 +1286,9 @@ Higeeeeeeeeeeeeeeeeee!<END>
 //POINTER #88 @ $1C77C4 - STRING #88 @ $1C6F8E
 
 #WRITE(GBA,$1C77C4)
-//Hey, Petra!<LINE>
+//Hey, Petera!<LINE>
 //Are you alright?<LINE>
-Hey, Petra! You alright bruh?<WAIT>
+Hey, Petera! You alright bruh?<WAIT>
 
 Ah, Dora! Thanks, you saved me!~<LINE>
 I really didn't know what to do...<WAIT>
@@ -1324,9 +1324,9 @@ I'll help you out too!<END>
 
 #WRITE(GBA,$1C77C8)
 //Became friends with the Karabon<LINE>
-//<SFX_LOAD><$00><SFX><$5C>Petra!<WAIT>
+//<SFX_LOAD><$00><SFX><$5C>Petera!<WAIT>
 Bomberman became friends with<LINE>
-Karabon <SFX_LOAD><$00><SFX><$5C>Petra!<WAIT>
+Karabon <SFX_LOAD><$00><SFX><$5C>Petera!<WAIT>
 
 //My ability is the Lazy Bomb. With it,<LINE>
 //bombs with take longer to detonate.<WAIT>

@@ -147,7 +147,7 @@ Great Eel<END>
 
 #WRITE(GBA,$273154)
 //ドーラ<END>
-Doora<END>
+Dora<END>
 
 //POINTER #21 @ $273158 - STRING #21 @ $2730C2
 
@@ -171,7 +171,7 @@ Doragone<END>
 
 #WRITE(GBA,$273164)
 //プチラ<END>
-Petitra<END>
+Petera<END>
 
 //POINTER #25 @ $273168 - STRING #25 @ $2730D4
 
