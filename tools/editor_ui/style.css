@@ -83,3 +83,10 @@ dialog::backdrop{background:#0009}
 .tbl td,.tbl th{padding:3px 6px;border-bottom:1px solid var(--line);text-align:left}
 .tbl tr.pick{background:#1d4f86}.tbl tbody tr{cursor:pointer}
 dialog label{display:inline-flex;gap:6px;align-items:center}
+dialog h4{margin:14px 0 4px;font-size:13px}
+dialog input.path{flex:1;min-width:0}
+dialog .help ol{margin:6px 0 6px 18px;padding:0}
+dialog .help li{margin:3px 0}
+dialog details summary{cursor:pointer;color:var(--text);margin:4px 0}
+dialog code{background:var(--panel2);padding:0 4px;border-radius:3px}
+.help .bad{color:var(--bad)}.help .warn{color:var(--warn)}.help .ok{color:var(--ok)}

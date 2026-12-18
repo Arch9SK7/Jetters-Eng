@@ -62,18 +62,12 @@ class Rom:
 
 
 def find_rom(cfg=None):
-    names = []
-    if cfg and cfg.get('rom'):
-        names.append(cfg['rom'])
-    names += ['jetters.gba', 'Jetters.gba', 'JETTERS.GBA']
-    for n in names:
-        p = os.path.join(ROOT, n)
-        if os.path.exists(p):
-            return Rom(p)
-    for n in os.listdir(ROOT):
-        if n.lower() == 'jetters.gba':
-            return Rom(os.path.join(ROOT, n))
-    sys.exit('Clean ROM not found: put the untouched Japanese ROM in the project root as jetters.gba')
+    import project_paths as pp
+    p = pp.find_clean_rom(cfg.get('rom') if cfg else None)
+    if p:
+        return Rom(p)
+    sys.exit('Clean ROM not found: put the untouched Japanese ROM in the project folder as jetters.gba, '
+             'or pick it in the Sprite Editor under Settings > Target ROM')
 
 
 # frames model

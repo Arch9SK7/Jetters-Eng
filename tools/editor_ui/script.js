@@ -8,14 +8,27 @@ const PROMPTS = new Set(['<PROMPT_YES>', '<PROMPT_NO>', '<PROMPT_SWAP_NO>', '<PR
 const NUMS = {'<NUMBER0>': '999', '<NUMBER1>': '999', '<NUMBER2>': '999', '<NUMBER1_2DIGIT>': '99', '<NUMBER2_2DIGIT>': '99'};
 const PLACES = {'<PLACE>': 'PLACE', '<WORLD>': 'WORLD', '<PLANET>': 'PLANET'};
 
-async function init() {
+async function loadMeta() {
   T.meta = await api('/api/script/meta');
-  const b = T.meta.box;
-  $('#sBoxW').value = store('boxW') || b.width; $('#sBoxR').value = store('boxR') || b.rows;
+  T.font = T.fontVar = T.fontBad = null;
   if (T.meta.fontOk) {
-    const img = await loadImage('/api/png?path=' + encodeURIComponent(T.meta.font));
+    const img = await loadImage('/api/png?path=' + encodeURIComponent(T.meta.font) + '&t=' + Date.now());
     T.font = tint(img, null); T.fontVar = tint(img, '#ffd84d'); T.fontBad = tint(img, '#ff8a95');
   } else log('Font not found (' + T.meta.font + ') - preview uses boxes', false);
+  $('#sTable').textContent = T.meta.table;
+  if (T.meta.emptyGlyphs.length)
+    log(`${T.meta.table} has letters with an empty cell in ${T.meta.font} (they will be invisible in the game): ` +
+        T.meta.emptyGlyphs.join(' ') + ' - draw them in the font image, then press Reload.', false);
+}
+async function reloadTable() {
+  await loadMeta();
+  T.blocks.forEach(b => T.issues[b.i] = layout(textOf(b)).issues);
+  await loadFiles(); renderStrings(); preview();
+}
+async function init() {
+  await loadMeta();
+  const b = T.meta.box;
+  $('#sBoxW').value = store('boxW') || b.width; $('#sBoxR').value = store('boxR') || b.rows;
   await loadFiles();
   const f = store('scriptFile');
   const pick = T.files.find(x => x.name === f) || T.files[0];
@@ -201,6 +214,7 @@ async function save() {
   await loadFiles(); await loadFile(T.file.name, true);
 }
 $('#sSaveBtn').onclick = () => act(save);
+$('#sReloadBtn').onclick = () => act(async () => { await reloadTable(); log('reloaded ' + T.meta.table + ' and ' + T.meta.font); });
 $('#sCheckBtn').onclick = () => act(async () => { const r = await api('/api/script/check', {args: ['--width', String(box().width)]}); log(r.log, r.ok); openLog(true); });
 function key(e) {
   if (e.target.matches('input,select,textarea')) return;
@@ -211,5 +225,6 @@ function key(e) {
   }
 }
 
-App.register('script', {init, isDirty, save, key, shown: () => {}});
+App.register('script', {init, isDirty, save, key, shown: () => {}, meta: () => T.meta,
+  settingsChanged: async (project, oldTbl) => { if (project.tbl !== oldTbl || !T.meta || T.meta.table !== project.tbl) await reloadTable(); }});
 })();

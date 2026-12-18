@@ -6,6 +6,7 @@ import json
 import mimetypes
 import os
 import re
+import shutil
 import struct
 import subprocess
 import sys
@@ -18,6 +19,7 @@ HERE = os.path.dirname(os.path.abspath(__file__))
 sys.path.insert(0, HERE)
 import spriteframes as sf  # noqa: E402
 import check_script as cs  # noqa: E402
+import project_paths as pp  # noqa: E402
 
 try:
     from PIL import Image
@@ -25,7 +27,6 @@ except ImportError:
     sys.exit('Pillow is required: pip install pillow')
 
 UI_DIR = os.path.join(HERE, 'editor_ui')
-SETTINGS = os.path.join(sf.ROOT, 'sprites', 'editor_settings.json')
 LOCK = threading.Lock()
 
 
@@ -81,18 +82,120 @@ def sheet_info(rel):
                 nonempty=[i for i, t in enumerate(tiles) if any(t)])
 
 
-def load_settings():
+load_settings = pp.load_settings
+save_settings = pp.save_settings
+
+
+def project_status():
+    """What the Settings window shows: which ROM and TBL are in use and any problems."""
+    s = load_settings()
+    rom = pp.find_clean_rom(sf.load_config().get('rom'))
+    problem = warning = None
+    if rom:
+        problem, warning = pp.check_rom(rom)
+    elif s.get('rom'):
+        problem = 'Target ROM not found: %s' % s['rom']
+    else:
+        problem = 'No ROM found. Put the untouched Japanese ROM in the project folder as jetters.gba, or pick it here.'
+    tables = pp.script_tables()
+    return dict(rom=pp.shortpath(rom) if rom else '', romProblem=problem, romWarning=warning,
+                projectRom=bool(pp.project_rom()),
+                tbl=pp.shortpath(pp.script_table()),
+                tblMixed=['%s (%s)' % (t, ', '.join(f)) for t, f in tables.items()] if len(tables) > 1 else [])
+
+
+def apply_settings(body):
+    """Save Settings. Returns log lines. Raises ValueError (nothing saved) on a bad ROM/TBL."""
+    s = load_settings()
+    out = []
+    if 'emulator' in body:
+        s['emulator'] = body['emulator'].strip().strip('"')
+    if 'armorFix' in body:
+        s['armorFix'] = bool(body['armorFix'])
+    if 'rom' in body:
+        r = body['rom'].strip().strip('"')
+        if r:
+            full = pp.abspath(r)
+            problem, warning = pp.check_rom(full)
+            if problem:
+                raise ValueError('Target ROM: ' + problem)
+            if warning:
+                out.append('WARNING: ' + warning)
+            s['rom'] = pp.shortpath(full)
+            if not pp.project_rom():
+                # build.asm, Atlas and flips all read jetters.gba from the project folder
+                if warning:
+                    out.append('not copied into the project folder as jetters.gba, because it is not the untouched ROM')
+                else:
+                    shutil.copyfile(full, os.path.join(sf.ROOT, 'jetters.gba'))
+                    out.append('copied %s to the project folder as jetters.gba (build.bat uses that name)'
+                               % os.path.basename(full))
+            elif os.path.normcase(pp.project_rom()) != os.path.normcase(full):
+                out.append('note: the project folder already has %s; build.bat keeps using that one'
+                           % os.path.basename(pp.project_rom()))
+        else:
+            s.pop('rom', None)
+    if body.get('tbl', '').strip():
+        t = body['tbl'].strip().strip('"')
+        if os.path.normcase(pp.abspath(t)) != os.path.normcase(pp.script_table()) or len(pp.script_tables()) > 1:
+            changed = pp.set_script_table(t)
+            out.append('TBL: %s - #ADDTBL updated in %d script file(s)' % (pp.shortpath(pp.abspath(t)), len(changed)))
+    save_settings(s)
+    out.append('settings saved')
+    return out
+
+
+def browse(kind, current=''):
+    """Native file picker (tkinter) so players can point at their own files."""
     try:
-        with open(SETTINGS) as f:
-            return json.load(f)
+        import tkinter as tk
+        from tkinter import filedialog
+    except ImportError:
+        raise ValueError('The Browse button needs tkinter (it comes with the normal Python installer). '
+                         'Type or paste the path instead.')
+    kinds = {
+        'rom': ('Pick the untouched Japanese Bomberman Jetters ROM', [('GBA ROM', '*.gba'), ('All files', '*.*')]),
+        'tbl': ('Pick the character table (TBL) for the script', [('Table file', '*.tbl'), ('All files', '*.*')]),
+        'emulator': ('Pick your emulator', [('Programs', '*.exe'), ('All files', '*.*')] if os.name == 'nt'
+                     else [('All files', '*')]),
+    }
+    title, types = kinds[kind]
+    start = pp.abspath(current) if current else sf.ROOT
+    if not os.path.isdir(start):
+        start = os.path.dirname(start)
+    if not os.path.isdir(start):
+        start = sf.ROOT
+    root = tk.Tk()
+    root.withdraw()
+    root.attributes('-topmost', True)
+    try:
+        p = filedialog.askopenfilename(parent=root, title=title, initialdir=start, filetypes=types)
+    finally:
+        root.destroy()
+    if not p:
+        return ''
+    return p if kind == 'emulator' else pp.shortpath(os.path.abspath(p))
+
+
+def font_report(font, codes):
+    """Codes in the table whose cell in the font image is empty (the letter would be invisible),
+    and free codes in the printable range that new letters can use."""
+    empty = []
+    try:
+        im = Image.open(safe_path(font)).convert('L')
+        if im.size[0] >= 128 and im.size[1] >= 128:
+            bg = max(im.getcolors(im.size[0] * im.size[1]))[1]   # most common colour, like font1bpp.py
+            for ch, code in codes.items():
+                if ch.strip() == '' or code < 0x20:
+                    continue
+                cell = im.crop(((code % 16) * 8, (code // 16) * 8, (code % 16) * 8 + 8, (code // 16) * 8 + 8))
+                if all(v == bg for v in cell.tobytes()):
+                    empty.append(ch)
     except (OSError, ValueError):
-        return {}
-
-
-def save_settings(s):
-    os.makedirs(os.path.dirname(SETTINGS), exist_ok=True)
-    with open(SETTINGS, 'w', newline='\n') as f:
-        json.dump(s, f, indent=2)
+        pass
+    used = set(codes.values())
+    free = [c for c in range(0x80, 0xD0) if c not in used]
+    return empty, free
 
 
 def piece_dict(p):
@@ -321,8 +424,9 @@ def script_blocks(lines):
 
 
 def script_files():
-    tbl = cs.load_table(os.path.join(SCRIPT_DIR, 'jetters_eng.tbl'))
-    widths = cs.load_widths(os.path.join(sf.ROOT, 'asm', 'Font.asm'))
+    tbl_path = pp.script_table()
+    tbl = cs.load_table(tbl_path)
+    widths = cs.load_widths(os.path.join(sf.ROOT, 'asm', 'Font.asm'), tbl_path)
     out = []
     for f in sorted(os.listdir(SCRIPT_DIR)):
         if not re.match(r'^jetters_\d+\.txt$', f):
@@ -367,14 +471,17 @@ def width_table():
 
 def script_meta():
     tbl_chars, tbl_tags = {}, {}
-    for raw in open(os.path.join(SCRIPT_DIR, 'jetters_eng.tbl'), encoding='utf-8', errors='replace'):
+    tbl_path = pp.script_table()
+    if not os.path.isfile(tbl_path):
+        raise ValueError('TBL file not found: %s (pick one in Settings)' % pp.shortpath(tbl_path))
+    for raw in open(tbl_path, encoding='utf-8-sig', errors='replace'):
         line = raw.rstrip('\r\n').lstrip('/')
         if '=' not in line:
             continue
         k, v = line.split('=', 1)
         if len(k) == 2 and all(c in '0123456789ABCDEFabcdef' for c in k):
             is_tag = len(v) > 2 and v.startswith('<') and v.endswith('>')
-            (tbl_tags if is_tag else tbl_chars)[v] = int(k, 16)
+            (tbl_tags if is_tag else tbl_chars).setdefault(v, int(k, 16))
     names = {}
     p11 = os.path.join(SCRIPT_DIR, 'jetters_011.txt')
     if os.path.exists(p11):
@@ -385,8 +492,10 @@ def script_meta():
                 t = '\n'.join(l for l in b['text'].split('\n') if not l.strip().startswith('//'))
                 names[idx] = re.sub(r'<[^<>]*>', '', t).strip()
     font = 'assets/Font.bmp'
+    empty, free = font_report(font, tbl_chars)
     # dialogue box from the game's own textbox settings (0x081D5C9C): text area 23 x 3 tiles
     return dict(chars=tbl_chars, tags=tbl_tags, widths=width_table(), names=names,
+                table=pp.shortpath(tbl_path), emptyGlyphs=empty, freeCodes=free,
                 font=font, fontOk=os.path.exists(safe_path(font)),
                 box=dict(width=184, rows=3, lineStep=16, halfStep=8))
 
@@ -414,10 +523,22 @@ def save_script(name, edits):
     return len(edits)
 
 
-def run_build_bat():
+def title_version_last():
+    import title_version
+    return title_version.last_version() or ''
+
+
+def run_build_bat(version=None):
     if os.name != 'nt':
         return False, 'build.bat can only run on Windows.'
-    r = subprocess.run(['cmd', '/c', 'build.bat'], cwd=sf.ROOT, input=b'\r\n' * 30,
+    import title_version
+    version = (version or title_version.last_version() or '').strip().lstrip('vV')
+    if not title_version.VERSION_RE.match(version):
+        raise ValueError('"%s" is not a version like 1.0.7 (0.0.0 to 99.99.99)' % version)
+    # build.bat asks "apply the armor mitigation fix? Y/N" with choice, which beeps at every
+    # key that isn't Y or N - so answer it on the command line from Settings instead.
+    armor = 'Y' if load_settings().get('armorFix') else 'N'
+    r = subprocess.run(['cmd', '/c', 'build.bat', armor, version], cwd=sf.ROOT, input=b'\r\n' * 30,
                        stdout=subprocess.PIPE, stderr=subprocess.STDOUT, timeout=1800)
     out = r.stdout.decode('utf-8', 'replace')
     return r.returncode == 0 and 'Build Complete' in out, out
@@ -482,7 +603,8 @@ class Handler(BaseHTTPRequestHandler):
                 if u.path == '/api/state':
                     cfg = sf.load_config()
                     return self.send(200, dict(
-                        root=sf.ROOT, windows=os.name == 'nt', settings=load_settings(),
+                        root=sf.ROOT, windows=os.name == 'nt', settings=load_settings(), project=project_status(),
+                        version=title_version_last(),
                         sprites=[dict(name=k, tables=v['tables'], note=v.get('note', ''), words=bool(v.get('words')))
                                  for k, v in cfg['sprites'].items()],
                         maps=[dict(name=k, note=v.get('note', '')) for k, v in sf.load_maps_config().get('maps', {}).items()]))
@@ -515,6 +637,8 @@ class Handler(BaseHTTPRequestHandler):
         n = int(self.headers.get('Content-Length', 0))
         body = json.loads(self.rfile.read(n) or b'{}')
         try:
+            if u.path == '/api/browse':
+                return self.send(200, {'path': browse(body.get('kind', 'rom'), body.get('current', ''))})
             with LOCK:
                 p = u.path
                 if p == '/api/save':
@@ -531,20 +655,19 @@ class Handler(BaseHTTPRequestHandler):
                     ok, log = run_cmd(sf.cmd_build, [])
                     return self.send(200, {'ok': ok, 'log': log})
                 if p == '/api/buildbat':
-                    ok, log = run_build_bat()
+                    ok, log = run_build_bat(body.get('version'))
                     return self.send(200, {'ok': ok, 'log': log})
                 if p == '/api/buildtest':
-                    ok, log = run_build_bat()
+                    ok, log = run_build_bat(body.get('version'))
                     if ok:
                         log += '\n' + launch_rom()
                     return self.send(200, {'ok': ok, 'log': log})
                 if p == '/api/launch':
                     return self.send(200, {'ok': True, 'log': launch_rom()})
                 if p == '/api/settings':
-                    s = load_settings()
-                    s.update({k: v for k, v in body.items() if k in ('emulator',)})
-                    save_settings(s)
-                    return self.send(200, {'ok': True, 'log': 'settings saved', 'settings': s})
+                    lines = apply_settings(body)
+                    return self.send(200, {'ok': not any(l.startswith('WARNING') for l in lines), 'log': '\n'.join(lines),
+                                           'settings': load_settings(), 'project': project_status()})
                 if p == '/api/words':
                     ok, log = run_cmd(sf.cmd_words, [body['name']] + (['--force'] if body.get('force') else []))
                     return self.send(200, {'ok': ok, 'log': log})

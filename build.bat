@@ -12,6 +12,11 @@ if not defined ARMOR_FIX (
 )
 if "%ARMOR_FIX%"=="1" (echo Armor mitigation fix: ON) else (echo Armor mitigation fix: OFF - original armor behaviour)
 
+:: --- Patch version drawn on the title screen (0.0.0 to 99.99.99) ---
+:: Asks once; Enter keeps the last version. To skip the question run "build.bat Y 1.0.7".
+:: Draws into build\245144_title.bmp - assets\245144.bmp itself is not changed.
+python tools\title_version.py "%~2" || goto :error
+
 :: --- 1. Standard Game Assets ---
 tools\g1.exe assets\BattleMenu.bmp build\BattleMenuTile.bin build\BattleMenuMap.bin
 tools\lzss.exe -evo build\BattleMenuTile.bin
@@ -25,6 +30,8 @@ tools\g4custom build\FontBattle_Tiles.bin assets\FontBattle.bmp
 tools\lzss -evo build\FontBattle_Tiles.bin
 
 :: --- 2. HUD & Menu Assets ---
+:: 8-bit BMPs saved with a short palette (e.g. from Photoshop) confuse tools\g4; pad them to 256 colours first
+python tools\fix_bmp_palette.py --build build.bat || goto :error
 tools\g4 build\RMenu_t.bin assets\RMenu_TextBox.bmp assets\RMenu_ExpBar2.bmp assets\RMenu_ExpBar1.bmp assets\RMenu_Numbers.bmp assets\RMenu_Nav.bmp assets\RMenu_Items.bmp assets\RMenu_Bombs.bmp assets\RMenu_Karabon.bmp assets\RMenu_Unequip1.bmp assets\RMenu_Unequip2.bmp assets\RMenu_Armor1.bmp assets\RMenu_Armor2.bmp assets\RMenu_Armor3.bmp assets\RMenu_Armor4.bmp
 tools\lzss -evo build\RMenu_t.bin
 
@@ -65,7 +72,7 @@ tools\lzss -evo build\BHallBoard_t.bin
 tools\decompile_to_tileset assets\241384.bmp extract\2447C4_m.bin build\2411A4_p.bin build\241384_t.bin
 tools\lzss -evo build\241384_t.bin
 copy extract\2447C4_m.bin build\2447C4_m.bin
-tools\g4 build\245144_t.bin assets\245144.bmp
+tools\g4 build\245144_t.bin build\245144_title.bmp
 tools\lzss -evo build\245144_t.bin
 tools\g4custom build\245784_t.bin assets\245784.bmp
 tools\lzss -evo build\245784_t.bin

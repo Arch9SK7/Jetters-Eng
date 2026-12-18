@@ -162,6 +162,8 @@
     <label>Rows <input type="number" id="sBoxR" min="1" max="8" style="width:50px"></label>
     <button id="sBoxReset" title="Back to the in-game dialogue box: 184 px, 3 tile rows">Dialogue box</button>
     <span class="sp"></span>
+    <span class="muted" title="Character table used for the preview and the build (change it in Settings)">Table: <span id="sTable"></span></span>
+    <button id="sReloadBtn" title="Read the TBL, assets/Font.bmp and the widths in asm/Font.asm again after editing them">Reload table/font</button>
     <span id="sStatus" class="status">-</span>
     <button id="sCheckBtn" title="Run check_script.py (block overlaps, table characters)">Check script</button>
     <button id="sSaveBtn" class="primary" title="Ctrl+S">Save file</button>
@@ -222,10 +224,52 @@
   <div class="row" style="justify-content:flex-end"><button id="maCancel">Cancel</button><button id="maOk" class="primary">Add map</button></div>
 </dialog>
 
+<dialog id="verDlg" style="max-width:420px">
+  <h3 style="margin-top:0">Patch version</h3>
+  <p class="help">Drawn in the bottom-left of the title screen, as <b>v</b> + the version. 0.0.0 to 99.99.99.</p>
+  <div class="row"><label>Version <input id="verIn" placeholder="1.0.7" style="width:120px" autocomplete="off"></label></div>
+  <div id="verErr" class="help bad"></div>
+  <div class="row" style="justify-content:flex-end"><button id="verCancel">Cancel</button><button id="verOk" class="primary">Build</button></div>
+</dialog>
+
 <dialog id="setDlg">
   <h3 style="margin-top:0">Settings</h3>
-  <div class="row"><label>Emulator <input id="setEmu" placeholder="C:\Emulators\mGBA\mGBA.exe" style="width:420px"></label></div>
+
+  <h4>Target ROM</h4>
+  <div class="row"><input id="setRom" placeholder="jetters.gba" class="path"><button id="setRomBrowse">Browse...</button></div>
+  <div id="setRomInfo" class="help"></div>
+  <p class="help">The untouched Japanese ROM (<i>Bomberman Jetters - Densetsu no Bomberman</i>). The editor finds <b>jetters.gba</b> in the
+  project folder by itself; if yours has another name or lives somewhere else, pick it here. If the project folder has no jetters.gba
+  yet, it is copied in under that name, because build.bat, armips and the patch tools all read that file.</p>
+
+  <h4>TBL file</h4>
+  <div class="row"><input id="setTbl" placeholder="script/jetters_eng.tbl" class="path"><button id="setTblBrowse">Browse...</button></div>
+  <div id="setTblInfo" class="help"></div>
+  <details class="help">
+    <summary>Translating into another language? How to add your own letters</summary>
+    <ol>
+      <li>Copy <b>script/jetters_eng.tbl</b> (for example to <b>script/jetters_es.tbl</b>) and pick the copy here. Saving points the
+        <code>#ADDTBL</code> line of every script file at it, so the Script preview, the script check and the real build (Atlas) all use it.</li>
+      <li>Give each new letter a free code: add a line such as <code>80=&ntilde;</code>. Save the table as UTF-8.
+        <span id="setFree"></span></li>
+      <li>Draw the letter in <b>assets/Font.bmp</b> in that code's 8&times;8 cell: row = first hex digit, column = second
+        (<code>80</code> is row 8, column 0).</li>
+      <li>Set its width in pixels in <b>asm/Font.asm</b> (<code>WidthTable</code>, the line under <code>; 0x80</code>).</li>
+    </ol>
+    The Script tab then draws your letters in its text box previews and measures them for line widths. One byte per letter leaves room
+    for about 80 new letters, which covers accented Latin alphabets (Spanish, French, Portuguese, German...). Languages with thousands of
+    characters, like Chinese, need a 2-byte text engine in the game first.
+  </details>
+
+  <h4>Emulator</h4>
+  <div class="row"><input id="setEmu" placeholder="C:\Emulators\mGBA\mGBA.exe" class="path"><button id="setEmuBrowse">Browse...</button></div>
   <p class="help">Used by Build &amp; Test and Open ROM. Leave empty to open jetters_eng.gba with whatever program Windows uses for .gba files.</p>
+
+  <h4>Build</h4>
+  <div class="row"><label><input type="checkbox" id="setArmor"> Apply the armor mitigation fix</label></div>
+  <p class="help">Answers build.bat's "Do you wish to apply the armor mitigation fix?" question for Build &amp; Test and Run build.bat.
+  Unticked builds the original armor behaviour.</p>
+
   <div class="row" style="justify-content:flex-end"><button id="setCancel">Cancel</button><button id="setOk" class="primary">Save</button></div>
 </dialog>
 

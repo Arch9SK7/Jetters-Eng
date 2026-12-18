@@ -5,13 +5,15 @@ import re
 import sys
 
 ROOT = os.path.abspath(os.path.join(os.path.dirname(os.path.abspath(__file__)), '..'))
+sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
+import project_paths  # noqa: E402  (which TBL the script files use)
 TOKEN = re.compile(r'<\$[0-9A-Fa-f]{2}>|<[^<>]+>|.')
 BREAKS = re.compile(r'<(?:LINE|HALF|WAIT|NEXT|END|PAUSE|CLOSE|E01F_CLEAR)>')
 
 
 def load_table(path):
     tbl = {}
-    for raw in open(path, encoding='utf-8', errors='replace'):
+    for raw in open(path, encoding='utf-8-sig', errors='replace'):
         line = raw.rstrip('\r\n')
         if line.startswith('/'):
             line = line[1:]
@@ -23,7 +25,13 @@ def load_table(path):
     return tbl
 
 
-def load_widths(path):
+def load_widths(path, table=None):
+    """{character: width in px}. Widths come from WidthTable in Font.asm by the
+    character's code in the TBL, so new letters added to the table are measured too."""
+    allw = load_all_widths(path)
+    if allw is not None:
+        codes = load_codes(table or project_paths.script_table())
+        return {c: allw[k] for c, k in codes.items() if len(c) == 1}
     widths = {}
     try:
         txt = open(path, encoding='utf-8', errors='replace').read()
@@ -112,12 +120,12 @@ def load_all_widths(path):
 
 def load_codes(path):
     codes = {}
-    for raw in open(path, encoding='utf-8', errors='replace'):
+    for raw in open(path, encoding='utf-8-sig', errors='replace'):
         line = raw.rstrip('\r\n').lstrip('/')
         if '=' in line:
             k, v = line.split('=', 1)
-            if len(k) == 2:
-                codes[v] = int(k, 16)
+            if len(k) == 2 and all(c in '0123456789ABCDEFabcdef' for c in k):
+                codes.setdefault(v, int(k, 16))
     return codes
 
 
@@ -144,7 +152,7 @@ def check_pages(files):
     widths = load_all_widths(os.path.join(ROOT, 'asm', 'Font.asm'))
     if widths is None:
         return []
-    codes = load_codes(os.path.join(ROOT, 'script', 'jetters_eng.tbl'))
+    codes = load_codes(project_paths.script_table())
     over = []
     for f in files:
         if os.path.basename(f) not in PAGE_FILES:
@@ -181,7 +189,7 @@ def main_args(args):
         rom = args[args.index('--rom') + 1]
     if '--width' in args:
         width = int(args[args.index('--width') + 1])
-    tbl = load_table(os.path.join(ROOT, 'script', 'jetters_eng.tbl'))
+    tbl = load_table(project_paths.script_table())
     widths = load_widths(os.path.join(ROOT, 'asm', 'Font.asm'))
     files = sorted(glob.glob(os.path.join(ROOT, 'script', 'jetters_*.txt')))
     info = []
