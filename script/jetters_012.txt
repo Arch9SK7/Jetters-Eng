@@ -432,7 +432,7 @@ Signpost Kingdom<END>
 //POINTER #82 @ $302914 - STRING #82 @ $302749
 
 #WRITE(GBA,$302914)
-Moto jetter<END>
+Moto Jetter<END>
 
 //POINTER #83 @ $302918 - STRING #83 @ $302751
 
