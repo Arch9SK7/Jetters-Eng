@@ -511,7 +511,7 @@ They better not hurt Akane-chan...<END>
 L-O-V-E!<LINE>
 I love Aka-...<WAIT>
 
-Ah! T-that's...? T-That's...!<LINE>
+Ah! T-that's...? T-that's...!<LINE>
 Akane-chan's Autograph!<WAIT>
 
 It's so nice... So pretty...<LINE>
@@ -545,7 +545,7 @@ Welcome to Ember City!<WAIT>
 
 //Just to the east of here is the much<LINE>
 //larger Lava City.<WAIT>
-east of here is the much larger<LINE>
+East of here is the much larger<LINE>
 Lava City.<WAIT>
 
 //However, it seems like right now<LINE>
@@ -560,7 +560,7 @@ going on there right now...<END>
 Ah! You're the leader of the Jetters!<LINE>
 Welcome to Ember City!<WAIT>
 
-east of here is the much larger<LINE>
+East of here is the much larger<LINE>
 Lava City.<END>
 //I'm a big fan! **Blush**<LINE>
 //(He's even hotter IRL!)<END>
@@ -830,9 +830,9 @@ Don't overdo it now.<END>
 //through a passage in the east side.<END>
 
 Going west will take you to<LINE>
-Caldera Lake.<WAIT>
+Caldera Lake,<WAIT>
 
-While going east will take you to<LINE>
+while going east will take you to<LINE>
 the Volcano Area.<END>
 
 
@@ -912,7 +912,7 @@ can't be hurt by fire, so watch out!<END>
 Only the Mayor can open the passage<LINE>
 leading to the Northern Volcano Area.<WAIT>
 
-Right now the idol Akane is the acting<LINE>
+Right now, the idol Akane is the acting<LINE>
 Mayor for a Day, so she should<WAIT>
 
 be able to open it up for you.<END>
@@ -999,7 +999,7 @@ to be more like that myself!<END>
 //POINTER #65 @ $1C7768 - STRING #65 @ $1C6A4B
 
 #WRITE(GBA,$1C7768)
-Became friends with the<LINE>
+Bomberman became friends with the<LINE>
 <SFX_LOAD><$00><SFX><$5C>Karabon Dora!<WAIT>
 
 //My ability is the Hasty Bomb. It will<LINE>

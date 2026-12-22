@@ -423,7 +423,7 @@ why the well dried up!<END>
 //POINTER #33 @ $1C522C - STRING #33 @ $1C2864
 
 #WRITE(GBA,$1C522C)
-So the underground waterway really<LINE>
+So, the underground waterway really<LINE>
 was the source of the problem...<END>
 
 
@@ -754,7 +754,7 @@ Thank you so much for your help!<END>
 This is the land of the signposts.<LINE>
 The Signpost Kingdom!<WAIT>
 
-And I am the king of this kingdom.<LINE>
+And I am the king of this kingdom,<LINE>
 Signpost Woodrow the IIIrd.<WAIT>
 
 Welcome, Bomberman. Since that day<LINE>
@@ -1032,7 +1032,7 @@ I could entrust Pan to you.<WAIT>
 The key to winning is to be in sync<LINE>
 with the rhythm of your Karabon.<WAIT>
 
-Keep trying and you'll figure it out.<LINE>
+Keep trying, and you'll figure it out.<LINE>
 I'll be waiting!<END>
 
 
@@ -1729,7 +1729,7 @@ I'll open the gate for you.<WAIT>
 In their song, the Signpost Chorus<LINE>
 all together, altogether...<WAIT>
 
-The Chorus has how many members?<LINE>
+How many times was sign said?<LINE>
 <S8>12<S8><S8><S8><S8><S6>13<S8><S8><S8><S8><S6>14<PROMPT_3><$00><$02><$06><$02><$0C><$02><$05><$93><$05><$93><$05><$94>
 
 
@@ -1892,8 +1892,8 @@ It's been years since the last one.<END>
 //POINTER #164 @ $1C5438 - STRING #164 @ $1C48DB
 
 #WRITE(GBA,$1C5438)
-This is the land of the signposts.<LINE>
-The Signpost Kingdom!<END>
+This is the land of the signposts,<LINE>
+the Signpost Kingdom!<END>
 
 
 //POINTER #165 @ $1C543C - STRING #165 @ $1C48F2
@@ -2025,7 +2025,7 @@ proper order.<JUMP><$05><$AF>
 
 #WRITE(GBA,$1C546C)
 Hello there! You should talk with<LINE>
-the sign post that is 2 below me.<END>
+the signpost that is 2 below me.<END>
 
 
 //POINTER #178 @ $1C5470 - STRING #178 @ $1C4BCD

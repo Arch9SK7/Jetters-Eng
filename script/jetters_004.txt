@@ -24,7 +24,7 @@
 #WRITE(GBA,$1C1B3C)
 <JUMP_FLAG_SET><$02><$03><$04><$26>
 Oh! You're one of the Jetters! You<LINE>
-came because the bridge fell, right?<WAIT>
+came, because the bridge fell, right?<WAIT>
 A few days ago, the ground suddenly<LINE>
 started shaking a lot.<WAIT>
 The shock from that destroyed the<LINE>
@@ -35,12 +35,12 @@ bridge to East Aqua.<END>
 
 #WRITE(GBA,$1C1B40)
 <JUMP_FLAG_SET><$02><$03><$04><$25>
-You came because the bridge fell? The<LINE>
-Jetters must have a lot of spare time.<WAIT>
-You really didn't have to come. Our<LINE>
-carpenter will fix the bridge right up.<WAIT>
-He can be a bit careless at times,<LINE>
-but there's no denying his skill.<WAIT>
+You came, because the bridge fell?<LINE>
+The Jetters must have a lot of spare<WAIT>
+time. You really didn't have to come.<LINE>
+Our carpenter will fix the bridge<WAIT>
+right up. He can be a bit careless at<LINE>
+times, but there's no denying his skill.<WAIT>
 He lives in the house next door along<LINE>
 with his wife.<END>
 
@@ -155,7 +155,7 @@ and next to some cliffs.<END>
 //POINTER #11 @ $1C1B68 - STRING #11 @ $1BE2FB
 
 #WRITE(GBA,$1C1B68)
-Welcome! This is the town of<LINE>
+Welcome! This is the village of<LINE>
 West Aqua.<WAIT>
 Hey! Aren't you a member of the<LINE>
 Jetters? That's so cool!<WAIT>
@@ -208,7 +208,7 @@ Please sit still for just a moment...<WAIT>
 
 <HEAL><SFX><$30>
 There, you're all fixed up!<LINE>
-Don't over do it now.<END>
+Don't overdo it now.<END>
 
 
 //POINTER #17 @ $1C1B80 - STRING #17 @ $1BE4BE
@@ -1074,7 +1074,7 @@ Things were proceeding well without<LINE>
 any trouble until several weeks ago...<WAIT>
 We discovered the Beam Cannon that<LINE>
 had once brought destruction to<WAIT>
-the ancient civilization. Then, those<LINE>
+the ancient civilization. Then those<LINE>
 bandits stole what we had found!<WAIT>
 It keeps me up at night, thinking<LINE>
 about what they might do with it...<END>
@@ -1245,7 +1245,7 @@ never discovered that thing...<END>
 
 #WRITE(GBA,$1C1CE0)
 Did you come to get some non-melting<LINE>
-ice? Because it doesn't melt easily.<WAIT>
+ice? Because it doesn't melt easily,<WAIT>
 It's very useful. You should take some<LINE>
 to a workshop as an ingredient.<WAIT>
 If something happens to it, you can<LINE>
@@ -1578,7 +1578,7 @@ We just needed a bit more time...<WAIT>
 Why is it that I, Mujoe, must always<LINE>
 be bothered by the likes of you?<WAIT>
 It's been a bit since we last met, hm?<LINE>
-Come forth! Take him out!<END>
+Come forth, Drill Mole! Take him out!<END>
 
 
 //POINTER #144 @ $1C1D7C - STRING #144 @ $1C0E79

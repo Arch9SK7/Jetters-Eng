@@ -171,7 +171,7 @@ mound of ice.<WAIT>
 Ice from that mound seems to melt at<LINE>
 a very slow rate.<WAIT>
 
-Which reminds me, on top of the mound,<LINE>
+Which reminds me. On top of the mound,<LINE>
 there's some sort of red object...<END>
 
 
@@ -418,7 +418,7 @@ probably ask her to open it for you!<END>
 <JUMP_FLAG_SET><$02><$74><$07><$24>In Morimori Forest to the south, there<LINE>
 is a place called Tornado Cave.<WAIT>
 
-Inside of there, a tiny tornado whirls<LINE>
+Inside there, a tiny tornado whirls<LINE>
 around an inner room.<WAIT>
 
 If wonder if it would be possible to<LINE>
@@ -891,7 +891,7 @@ Ah... I'm so worried...<END>
 
 #WRITE(GBA,$1CA324)
 As I figured, they were playing near<LINE>
-the cliffs. Even after I said not to...<WAIT>
+the cliffs, even after I said not to...<WAIT>
 
 Thank you so much for going out and<LINE>
 finding them for me.<WAIT>
@@ -1385,7 +1385,7 @@ has been activated!<END>
 //POINTER #124 @ $1CA3E8 - STRING #124 @ $1C9B93
 
 #WRITE(GBA,$1CA3E8)
-Aqua Town warp point<LINE>
+Aqua Village warp point<LINE>
 has been activated!<END>
 
 
