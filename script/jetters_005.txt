@@ -751,8 +751,8 @@ Thank you so much for your help!<END>
 
 #WRITE(GBA,$1C529C)
 <JUMP_FLAG_SET><$02><$3F><$05><$3E>
-This is the land of the signposts.<LINE>
-The Signpost Kingdom!<WAIT>
+This is the land of the signposts,<LINE>
+the Signpost Kingdom!<WAIT>
 
 And I am the king of this kingdom,<LINE>
 Signpost Woodrow the IIIrd.<WAIT>
@@ -1771,7 +1771,7 @@ Please be respectful in her presence.<END>
 
 #WRITE(GBA,$1C5404)
 Uuuu~ Uuuu~<LINE>
-Sign Sign Signpost Post Post~<WAIT>
+Signpost~<WAIT>
 
 We are the Signpost Chorus.<LINE>
 Today's another cheerful day!<END>

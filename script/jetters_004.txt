@@ -1246,7 +1246,7 @@ never discovered that thing...<END>
 #WRITE(GBA,$1C1CE0)
 Did you come to get some non-melting<LINE>
 ice? Because it doesn't melt easily,<WAIT>
-It's very useful. You should take some<LINE>
+it's very useful. You should take some<LINE>
 to a workshop as an ingredient.<WAIT>
 If something happens to it, you can<LINE>
 always come back here for more!<WAIT>
